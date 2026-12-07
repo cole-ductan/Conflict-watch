@@ -729,11 +729,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Mon Dec 7, 2026, 4:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 10:32 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
+      <span class="hs-time">Updated Mon Dec 7, 2026, 5:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 4:16 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
     </div>
-    <p class="hs-lede">A cyberattack forced battery maker LG Energy Solution to shut all 15 of its plants worldwide on Sunday — including its US factories in Michigan, Arizona, Tennessee, Ohio and Georgia. Seven plants, all in the US, were back running by Monday afternoon, and later reports put the total at 10 of 15 resumed; the attacker is unknown and ransomware is suspected but unconfirmed. <a href="https://conflictreadyusa.com/reports/lg-energy-cyberattack-dec7/">US Battery Plants Halted</a></p>
-    <p class="hs-why"><span>Why this matters for the US</span> — A single intrusion idled US battery production for a major Tesla and GM supplier — a one-day stop to American EV and energy-storage manufacturing, with no attribution yet.</p>
+    <p class="hs-lede">Hackers breached the State Department's worldwide vendor payment system, SHIFTS, about two weeks ago, and the department shut it down — it is still offline today while patches are applied, with a workaround keeping payments moving. The attacker is believed to have got in through a phishing-style attack; no suspect has been named and the department says no classified information was involved. <a href="https://conflictreadyusa.com/reports/state-dept-shifts-breach-dec7/">State Payment System Hacked</a></p>
+    <p class="hs-why"><span>Why this matters for the US</span> — A breach took a federal payment system that moves money to vendors worldwide offline for two weeks, with other agencies depending on it — the latest intrusion into a US government payment system, still with no attacker named.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/us-f-16-down-hormuz-dec4/">F-16 Down Near Hormuz <span class="arr" aria-hidden="true">↓</span></a>
@@ -1184,6 +1184,23 @@ var THEATER_NAMES = {
   "cyber-homeland":"Cyber / Homeland"
 };
 var REPORTS = [
+{
+  id:"state-dept-shifts-breach-dec7",
+  ts:"2026-12-07T22:16:00Z",
+  group:"Monday, December 7, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Cyberattack — State Department payment system",
+  title:"State Department payment system SHIFTS shut down after breach; still offline two weeks on (Reuters / Fox News)",
+  headline:"State Payment System Hacked",
+  simple:"Hackers got into the State Department's worldwide payment system about two weeks ago, and the department shut the system down — it is still offline today. The system, called SHIFTS, pays foreign vendors for things like schools and rent for Americans working overseas. The department says the system handles no classified information and that it has a workaround keeping payments moving, but other federal agencies also depend on the system. Nobody has said who did it, and the department has not said whether any money or data was taken.",
+  summary:"NBC News reported on Monday, Dec. 7, 2026, citing two people familiar with the incident, that the State Department's Secure HTTP Internet File Transfer System (SHIFTS) — the tool it uses to send payments to vendors around the world — was breached about two weeks ago. The department shut the system down after the breach, and it remained offline on Monday while patches were made to fix the vulnerabilities, according to the reports. SHIFTS is used to make basic payments to foreign vendors for schools, rents and other everyday living costs for Americans working overseas, and NBC reported the outage could cause major problems for other federal agencies that also depend on the system. Fox News separately reported that the attacker is believed to have gained access through a phishing-style attack, and quoted a State Department spokesperson saying the department \"proactively protected sensitive information\" after spotting \"potentially inappropriate activity\" on the unclassified system. A State Department official told Fox News the breach was identified quickly, what was accessed was determined and the vulnerability was patched, and that a workaround is in place \"to allow processing to continue at the requisite speed\" — but the system stayed down while officials probe for any other vulnerabilities. Contested/attributed claims: no suspect has been named and no attribution has been made public; neither report says whether any money or data was taken. Fox News was told the system processes no classified information, so the breach did not compromise national security — that is the department's position, not an independent finding. Why this matters for the US: a breach took a federal payment system that moves money to vendors worldwide offline for two weeks, with other agencies depending on it — the latest in a run of intrusions into US government payment systems, and still with no attacker named.",
+  confidence:"High that the breach and the shutdown happened — NBC News reported it citing two people familiar with the incident, Reuters carried the report, and Fox News independently reported the same breach with on-record State Department comment. Medium on the details: the phishing-style entry method and the \"no classified information\" assurance come from Fox News's sources and the department itself; who did it, and whether any money or data was taken, are unconfirmed.",
+  sources:[
+    {name:"Reuters — US State Department payment tool 'SHIFTS' shuts down after hack, NBC News reports", date:"Dec 7, 2026", url:"https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/"},
+    {name:"Fox News — State Department global vendor payment system remains down two weeks after cyber breach", date:"Dec 7, 2026", url:"https://foxnews.com/us/state-department-global-vendor-payment-system-remains-down-two-weeks-cyber-breach"}
+  ]
+},
 {
   id:"lg-energy-cyberattack-dec7",
   ts:"2026-12-07T09:03:00Z",
