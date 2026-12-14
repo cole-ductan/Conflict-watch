@@ -729,11 +729,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Mon Dec 14, 2026, 8:51 AM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 5:06 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
+      <span class="hs-time">Updated Mon Dec 14, 2026, 10:51 AM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 10:29 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
     </div>
-    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/nasa-energy-agencies-hit-dec14/">Reuters reported Monday that a fresh AI-powered hacking wave hit NASA, the Energy Department and the Patent Office plus nearly 80 other US government agencies, with Oak Ridge National Laboratory and the Nevada National Security Site among victims named for the first time and NASA credentials and mailbox files indicated stolen. That follows Iran's claimed strike on the US drone-guidance centre at Ali Al Salem in Kuwait early Monday and Britain's attribution of a June energy-sector cyberattack to Russia's FSB.</a></p>
-    <p class="hs-why"><span>Why this matters for the US</span> — US space, energy and nuclear-research agencies were breached through one common Microsoft flaw at AI speed, while a claimed strike on US drone operations in Kuwait and a Russian state cyberattack on a NATO ally press US forces and allies at the same time.</p>
+    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/houthi-riyadh-drone-dec14/">The Saudi-led coalition said Monday it thwarted a Houthi drone attack on a civilian site in Riyadh, with a Reuters journalist hearing a boom in the central Olaya district near the Al Faisaliah Tower — the latest in near-daily launches toward the capital.</a> <a href="https://conflictreadyusa.com/reports/vimo-aca-marketplaces-dec10/">Also added as a late catch: nine state health-insurance marketplaces went offline December 10 after vendor Vimo took its systems down over unusual activity, in what a person familiar with the matter called an apparent coordinated cyberattack, with six exchanges restored December 12.</a></p>
+    <p class="hs-why"><span>Why this matters for the US</span> — Houthi drones keep reaching the capital of a core US partner while, at home, one vendor incident took nine state marketplaces offline at peak enrollment, pressing US allies abroad and US government services at the same time.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/nasa-energy-agencies-hit-dec14/">NASA, Energy Agencies Hit <span class="arr" aria-hidden="true">↓</span></a>
@@ -1189,6 +1189,22 @@ var THEATER_NAMES = {
 };
 var REPORTS = [
 {
+  id:"houthi-riyadh-drone-dec14",
+  ts:"2026-12-14T16:29:00Z",
+  group:"Monday, December 14, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Houthi attacks — Saudi Arabia",
+  title:"Saudi-led coalition says it thwarts Houthi drone attack on Riyadh civilian site (Reuters)",
+  headline:"Riyadh Drone Thwarted",
+  simple:"The Saudi-led coalition said Monday it thwarted an attempted drone attack by Yemen's Iran-aligned Houthis on a civilian site in the Saudi capital Riyadh, without specifying the site. A Reuters journalist heard a loud boom in the busy central Olaya district and saw at least eight ambulances outside Riyadh's King Fahad National Library, next to the Al Faisaliah Tower. Saudi Arabia's government media office did not immediately respond to Reuters, and the Houthis had not commented. No casualties or damage were reported in the Reuters account. It is the latest in near-daily reported Houthi launches toward Riyadh, following Sunday's intercepted drone toward the Riyadh region.",
+  summary:"What happened — The Saudi-led coalition fighting Yemen's Houthis said on Monday, December 14, 2026, that it thwarted an attempted drone attack by the Iran-aligned group on a civilian site in the Saudi capital Riyadh, Reuters reported (page crawled 16:29 UTC / 10:29 AM CT). The coalition did not specify the site. A Reuters journalist heard a loud boom in the busy central Olaya district and saw at least eight ambulances outside Riyadh's King Fahad National Library, adjacent to the iconic Al Faisaliah Tower. Saudi Arabia's government media office did not immediately respond to a Reuters request for comment, and the Houthis had not commented on the incident. No casualties or damage were reported in the Reuters account. Context — This follows Sunday's coalition-announced interception of a Houthi drone toward the Riyadh region, already on this dashboard, and a run of near-daily reported Houthi launches toward the capital, including the December 6 Faisaliah Tower strike. Contested claims — The thwarted attack is the coalition's own account via Reuters; the intended site was not named, the Houthis had not claimed this launch, and the boom and ambulances observed by Reuters do not by themselves establish an impact, casualties, or damage. Why this matters for the US: repeated Houthi drone attacks on the capital of Saudi Arabia, a core US partner hosting US forces and energy infrastructure tied to global oil supply, keep the risk of a wider Gulf escalation — and of a strike that gets through — elevated.",
+  confidence:"High that the coalition announced it thwarted the attempted attack and that a Reuters journalist heard a boom and saw ambulances in Olaya — verified against the original Reuters report (opened and read, crawled Dec 14, 2026, 16:29 UTC). Target site, casualties, and damage unconfirmed; no Houthi claim in the account.",
+  sources:[
+    {name:"Reuters — Saudi-led coalition says it thwarts Houthi drone attack on Riyadh civilian site", date:"Dec 14, 2026", url:"https://www.reuters.com/world/middle-east/saudi-led-coalition-says-it-thwarts-houthi-drone-attack-riyadh-civilian-site-2026-12-14/"}
+  ]
+},
+{
   id:"nasa-energy-agencies-hit-dec14",
   ts:"2026-12-14T11:06:25Z",
   group:"Monday, December 14, 2026",
@@ -1586,6 +1602,22 @@ var REPORTS = [
   flag:"No attribution — the skiff's occupants are unidentified and no group has claimed the incident; crew and vessel reported safe; the tanker is not named in the UKMTO advisory.",
   sources:[
     {name:"UKMTO — Warning 239-26 ATTACK (Gulf of Aden, 60NM southwest of Aden)", date:"Dec 11, 2026", url:"https://www.ukmto.org/-/media/ukmto/products/20261112-ukmto_-warning-239-26.pdf?rev=5228b031e1fb49e0a153baa356a973ee"}
+  ]
+},
+{
+  id:"vimo-aca-marketplaces-dec10",
+  ts:"2026-12-11T03:00:00Z",
+  group:"Thursday, December 10, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Cyber incident — US health insurance marketplaces",
+  title:"Tech outage disrupts Affordable Care Act sign-ups in nine states (Wall Street Journal)",
+  headline:"Nine Marketplaces Offline",
+  simple:"Nine state health-insurance marketplaces went offline on the night of Thursday, December 10, at the peak of Affordable Care Act enrollment, after their shared technology vendor Vimo took its systems down over unusual activity. The Wall Street Journal reported a person familiar with the matter said the incident appears to be a coordinated cyberattack involving unauthorized access in a few states; no agency or Vimo has confirmed a cyberattack or named an attacker. The affected states are Oregon, Nevada, Illinois, Pennsylvania, New Jersey, Virginia, Minnesota, New Mexico and Georgia. CMS said federal exchanges remained operational. Vimo later said it restored six of the nine exchanges on December 12, and Georgia, Pennsylvania and Illinois extended January-coverage enrollment deadlines.",
+  summary:"What happened — Nine state-based Affordable Care Act health-insurance marketplaces went offline on Thursday night, December 10, 2026, after shared vendor Vimo took its health exchange systems down around 9 p.m. over unusual activity, the Wall Street Journal reported December 11, at the peak of enrollment for January 1, 2027 coverage. The nine states are Oregon, Nevada, Illinois, Pennsylvania, New Jersey, Virginia, Minnesota, New Mexico and Georgia. New Mexico's marketplace told brokers it was investigating a security issue involving unauthorized access to vendor Vimo through its web interface. The Centers for Medicare and Medicaid Services said several state-based exchanges were taken offline for unscheduled maintenance due to unusual activity and that federal exchanges remained operational. Vimo later told NBC News it had restored service to Georgia, Minnesota, New Jersey, New Mexico, Oregon and Virginia on December 12; Georgia and Pennsylvania extended their January-coverage deadlines to December 22 and Illinois to December 31. Contested / attributed claims — A person familiar with the matter told the Journal the incident appears to be a coordinated cyberattack involving unauthorized access in a few states and that preliminary findings suggested customer information was not compromised; Vimo, CMS and the states have not confirmed a cyberattack, named an attacker, or confirmed enrollee data was accessed, and Illinois said no personal customer information was affected. No official has linked this outage to the separate state unemployment-system cyberattacks. Why this matters for the US: one vendor failure or intrusion taking nine state marketplaces offline at peak enrollment shows how concentrated US government-service technology is — a single platform can disrupt coverage sign-ups for millions across states at once.",
+  confidence:"High that nine state marketplaces went offline Dec 10 after Vimo took systems down and that six were restored Dec 12 — Wall Street Journal original reporting, corroborated by NBC News reporting and CMS/state statements. Medium on the cyberattack characterization, which rests on a person familiar with the matter; no official confirmation, attacker, or data-access finding.",
+  sources:[
+    {name:"Wall Street Journal — Tech outage disrupts Affordable Care Act sign-ups in nine states", date:"Dec 11, 2026", url:"https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e"}
   ]
 },
 {
