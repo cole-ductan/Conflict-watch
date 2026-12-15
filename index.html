@@ -729,11 +729,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Mon Dec 14, 2026, 8:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 7:02 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
+      <span class="hs-time">Updated Tue Dec 15, 2026, 2:09 AM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 11:45 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">30 High</span></p>
     </div>
-    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/houthi-riyadh-ballistic-dec15/">A Houthi ballistic missile fired toward Riyadh was intercepted and destroyed early Tuesday local time, the Saudi-led coalition said Monday evening US time — a boom was heard in the capital, civil defence warned of danger then gave the all-clear, and no damage or casualties were immediately reported, Reuters said. It is the second reported Houthi attack on Riyadh in a matter of hours, after Monday's thwarted drone attack on a civilian site in the capital.</a></p>
-    <p class="hs-why"><span>Why this matters for the US</span> — back-to-back drone and ballistic-missile attacks on the capital of a core US partner hosting US forces and oil infrastructure keep Gulf escalation risk elevated, even when both are stopped.</p>
+    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/al-kharsaah-lng-carrier-hit-dec14/">Nakilat confirmed its LNG carrier Al Kharsaah was hit by an unidentified object and damaged while transiting the Strait of Hormuz on Monday, with no crew injured; whether it is the same vessel as UKMTO Warning 244-26's unnamed tanker struck the same day is unconfirmed, so it is carried as its own report.</a> <a href="https://conflictreadyusa.com/reports/iran-orders-strike-us-ships-dec14/">Iran's top security official Mohsen Rezaei announced issued orders to strike US ships that come within an unspecified distance of Iranian ships to break the US naval blockade, with no such strike reported.</a></p>
+    <p class="hs-why"><span>Why this matters for the US</span> — confirmed damage to an LNG carrier in Hormuz, plus an issued Iranian order to strike US ships near the blockade, raises the risk of a direct US-Iran naval confrontation around the chokepoint US forces are protecting.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/nasa-energy-agencies-hit-dec14/">NASA, Energy Agencies Hit <span class="arr" aria-hidden="true">↓</span></a>
@@ -1189,6 +1189,22 @@ var THEATER_NAMES = {
 };
 var REPORTS = [
 {
+  id:"al-kharsaah-lng-carrier-hit-dec14",
+  ts:"2026-12-15T05:45:00Z",
+  group:"Tuesday, December 15, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Maritime attack — Strait of Hormuz",
+  title:"Nakilat confirms LNG carrier Al Kharsaah hit by unidentified object in Strait of Hormuz (Nakilat)",
+  headline:"LNG Carrier Hit",
+  simple:"Qatar Gas Transport Company (Nakilat) confirmed its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday, December 14, 2026. No crew members were injured, the vessel sustained damage, and assessments of the full extent and any pollution or environmental impact are ongoing. Nakilat did not name an attacker or say what the object was. Reuters reports this alongside UKMTO Warning 244-26, the unnamed tanker struck by an unknown projectile in Hormuz the same day, without confirming it is the same vessel — so this is carried as its own report and the two may yet prove to be one incident.",
+  summary:"What happened — In a statement dated December 14, 2026 and published December 15, 2026, at 05:45 UTC (11:45 PM CT Monday), Qatar Gas Transport Company (Nakilat) confirmed its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday, December 14, 2026. None of the crew were injured; the vessel sustained damage, with assessments ongoing to determine its full extent and any potential pollution or environmental impact. Nakilat called any action jeopardizing seafarers and commercial shipping unacceptable and said it remains in direct contact with the ship manager. Context — This is a named-vessel, shipping-company confirmation of damage to LNG shipping in Hormuz, on top of the weekend and Monday run of Hormuz incidents already on this dashboard, including the Limah tanker fire, the inbound tanker incident, the dhow attack near Khasab, and UKMTO Warning 244-26. Contested claims — Nakilat says unidentified object, not a projectile or a mine, and names no attacker. Reuters reports the Al Kharsaah incident alongside UKMTO Warning 244-26's unnamed tanker without confirming the same vessel; whether these are one incident or two is unestablished, and this report does not double-claim them as separate strikes. It also does not substantiate Iranian claims of tankers striking naval mines, which CENTCOM has denied. Why this matters for the US: confirmed damage to an LNG carrier in the Strait of Hormuz shows the threat to commercial shipping through the chokepoint extends beyond crude oil to liquefied natural gas, widening the energy-market and trade exposure US forces are working to contain.",
+  confidence:"High that Nakilat issued the confirmation and that the vessel was hit and damaged with no crew injured — verified against Nakilat's original statement (published Dec 15, 2026, 05:45 UTC). What hit the vessel, who was responsible, the full extent of damage, and whether this is the UKMTO 244-26 tanker are all unconfirmed.",
+  sources:[
+    {name:"Nakilat — Al Kharsaah vessel incident in the Strait of Hormuz", date:"Dec 15, 2026", url:"https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"}
+  ]
+},
+{
   id:"houthi-riyadh-ballistic-dec15",
   ts:"2026-12-15T01:02:58Z",
   group:"Monday, December 14, 2026",
@@ -1202,6 +1218,22 @@ var REPORTS = [
   confidence:"High that the Saudi-led coalition announced the interception and that a Reuters witness heard a boom and civil defence issued then lifted a danger alert — verified against the original Reuters report (published Dec 15, 2026, 01:02 UTC). Missile origin rests on the coalition's account; damage/casualties none immediately reported.",
   sources:[
     {name:"Reuters — Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile", date:"Dec 15, 2026", url:"https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/"}
+  ]
+},
+{
+  id:"iran-orders-strike-us-ships-dec14",
+  ts:"2026-12-14T20:20:00Z",
+  group:"Monday, December 14, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Iran orders — US naval blockade",
+  title:"Iran issues orders aimed at breaking the US naval blockade, top security official says (Reuters)",
+  headline:"Iran Orders Strikes",
+  simple:"Iran has issued orders aimed at breaking the US naval blockade that tell its armed forces to strike US ships if they come closer than a certain distance, top Iranian security official Mohsen Rezaei said in a state TV interview broadcast Monday, December 14, 2026, Reuters reported. Rezaei, secretary of Iran's Supreme National Security Council, said the first order was issued by the General Staff of the Armed Forces and that subsequent phases will follow, but he did not specify the distance. Reuters reports visible Iranian crude exports have decreased to near zero in recent months due to the blockade. No strike on a US ship under this order has been reported.",
+  summary:"What happened — Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said in an interview with Iranian state TV broadcast Monday, December 14, 2026, that Tehran has issued orders aimed at breaking the US naval blockade, telling its armed forces to strike US ships if they come closer than a certain distance, Reuters reported. Rezaei said: if US naval vessels come closer than a certain distance in order to control Iranian ships, Iran will strike their vessels without a doubt. He did not specify the distance. He said the first order to break the blockade has been issued to the armed forces by the General Staff of the Armed Forces and that there will be subsequent phases. Context — Washington reimposed a naval blockade on Iran and added aviation and land transport restrictions after an interim agreement to end the war stalled in July, Reuters reports; visible Iranian crude exports have decreased to near zero in recent months due to the blockade. Iran says it controls passage through the Strait of Hormuz and will only reopen it when Washington meets its conditions, including halting hostilities, lifting the blockade, and waiving sanctions. This goes beyond Rezaei's earlier watched-only threats and blockade rhetoric: it is an announced, issued order with a stated trigger, though the trigger distance is unspecified. Contested claims — The order is Rezaei's account on state TV via Reuters; no independent confirmation of the order's text, the distance threshold, or any implementation has been reported, and no strike on a US vessel under it has been reported. Why this matters for the US: an issued Iranian order to strike US naval vessels that approach Iranian ships raises the risk of a direct US-Iran naval confrontation around the blockade and the Strait of Hormuz, where US forces are protecting commercial shipping.",
+  confidence:"High that Rezaei made the announcement on state TV — verified against the original Reuters report (Dec 14, 2026). Whether the order exists in the form described, its distance threshold, and whether it will be implemented are unverified; no resulting strike has been reported.",
+  sources:[
+    {name:"Reuters — Iran issues orders aimed at breaking the US naval blockade, top security official says", date:"Dec 14, 2026", url:"https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/"}
   ]
 },
 {
