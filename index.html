@@ -729,11 +729,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Wed Dec 16, 2026, 2:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 10:00 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">32 High</span></p>
+      <span class="hs-time">Updated Wed Dec 16, 2026, 3:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 2:52 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">37 High</span></p>
     </div>
-    <p class="hs-lede">Cisco disclosed a <a href="https://conflictreadyusa.com/reports/cisco-firewall-flaw-exploited-dec16/">maximum-severity flaw in its ASA and FTD firewall VPN software</a> that attackers have been exploiting since November, and CISA gave federal agencies until December 19 to fix it. It lands on a day when a tanker was <a href="https://conflictreadyusa.com/reports/ukmto-250-26-tanker-djibouti-dec16/">sunk by an unknown projectile off Djibouti</a> (UKMTO warning 250-26) and UKMTO issued a time-late warning 251-26 for a tanker struck near Basra, the same area where two tankers were targeted by drones this morning.</p>
-    <p class="hs-why"><span>Why this matters for the US</span> — The exploited Cisco flaw sits on the firewalls that guard remote access into US government and corporate networks, while tanker attacks at both Bab el-Mandeb and the northern Gulf keep pressure on US trade and energy routes.</p>
+    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/doj-emergency-alert-hack-dec16/">Justice Alert System Hacked</a> — the Justice Department confirmed hackers breached its legacy emergency alert system in the AI-powered Microsoft IIS wave that has hit about 80 government agencies, with the system now offline and no significant disruption reported. It follows <a href="https://conflictreadyusa.com/reports/cisco-firewall-flaw-exploited-dec16/">Cisco Firewall Flaw Exploited</a>, Cisco's disclosure of a maximum-severity firewall flaw exploited since November, on a day a tanker was sunk off Djibouti — <a href="https://conflictreadyusa.com/reports/ukmto-250-26-tanker-djibouti-dec16/">Tanker Sunk Off Djibouti</a>.</p>
+    <p class="hs-why"><span>Why this matters for the US</span> — Federal emergency communications and the firewalls guarding government remote access are both under active exploitation, while tanker attacks keep pressure on US trade routes.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/cisco-firewall-flaw-exploited-dec16/">Cisco Firewall Flaw Exploited <span class="arr" aria-hidden="true">↓</span></a>
@@ -1188,6 +1188,22 @@ var THEATER_NAMES = {
   "africa":"Africa"
 };
 var REPORTS = [
+{
+  id:"doj-emergency-alert-hack-dec16",
+  ts:"2026-12-16T20:52:00Z",
+  group:"Wednesday, December 16, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Cyber breach — DOJ emergency alert system",
+  title:"US Justice Department breached as part of AI-powered hacking wave",
+  headline:"Justice Alert System Hacked",
+  simple:"Hackers broke into a Justice Department emergency alert system in the same AI-powered wave that hit about 80 government agencies. The department says the system was old, already being retired, and is now offline with no major disruption. Researchers say phone numbers and text messages may have been stolen, but the department has not confirmed what was taken.",
+  summary:"A hacker or hackers broke into an emergency alert system at the US Justice Department, part of an AI-powered hacking wave exploiting vulnerable Microsoft Internet Information Services (IIS) systems, Reuters reported Dec 16, citing a DOJ spokesperson and a person familiar with the matter. The intrusion occurred over the past week and targeted a federal crisis communications system designed to send emergency alerts to personnel, the person familiar said. A DOJ spokesperson said: \"The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.\" The FBI did not respond to Reuters and DOJ answered no further questions. Gambit Security said the hack involved theft of phone numbers and text communications from an unnamed federal alerting system; the person familiar confirmed it belonged to DOJ — DOJ itself has not confirmed any data theft. The flaw was disclosed Dec 9; about 80 federal, state and local agencies including NASA, Energy and the Patent Office were hit in the wave. Attacker identity is not named in the Reuters account. Why this matters for the US: The system that warns federal law-enforcement personnel in an emergency was itself breached, and any stolen phone numbers/texts could expose personnel to follow-on targeting even though the legacy system is now offline.",
+  confidence:"High that DOJ confirmed a legacy system incident — DOJ spokesperson to Reuters. Medium on details: the emergency-alert identity rests on a person familiar with the matter, the phone/text theft rests on Gambit Security, and the attacker is unnamed in the Reuters account.",
+  sources:[
+    {name:"Reuters — US Justice Department breached as part of AI-powered hacking wave", date:"Dec 16, 2026", url:"https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/"}
+  ]
+},
 {
   id:"cisco-firewall-flaw-exploited-dec16",
   ts:"2026-12-16T16:00:00Z",
