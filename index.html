@@ -729,11 +729,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Fri Dec 18, 2026, 8:51 AM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 12:05 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">37 High</span></p>
+      <span class="hs-time">Updated Fri Dec 18, 2026, 3:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 12:52 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">37 High</span></p>
     </div>
-    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/romania-tanker-fire-dec18/">Tanker Burns Off Romania</a> — the Panama-flagged ORIS SOFI caught fire inside Romanian territorial waters near the Sulina Canal on Friday morning, its Turkish captain missing and the other 13 crew accounted for, Reuters reported; the cause was not stated. Romania also scrambled fighter jets twice the same morning for drones entering or approaching its airspace. No new High or Critical brief this cycle.</p>
-    <p class="hs-why"><span>Why this matters for the US</span> — a burning tanker and repeated drone incursions inside a NATO ally's waters and airspace test the alliance deterrence the US is treaty-bound to uphold, on the Danube route Ukraine's grain exports depend on.</p>
+    <p class="hs-lede"><a href="https://conflictreadyusa.com/reports/houthi-jazan-power-station-dec18/">Jazan Power Station Hit</a> — Yemen's Houthis hit an electricity distribution station in Al-Madaya, Jazan, on Friday, setting one transformer on fire; the fire was controlled, no one was injured, and power was briefly disrupted for a very limited number of customers before service was restored, while wider Houthi claims of refinery and power-station strikes in Riyadh and the Eastern Province remain unconfirmed by Saudi Arabia. Iran's navy claim that two more oil tankers caught fire after hitting mines in the eastern Strait of Hormuz on Friday evening is in the Unverified section, unconfirmed. No new High or Critical brief this cycle.</p>
+    <p class="hs-why"><span>Why this matters for the US</span> — Houthi strikes on a key US ally's energy infrastructure plus claimed new Hormuz mine fires squeeze both Gulf energy supply and the shipping routes US forces are protecting.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/cisco-firewall-flaw-exploited-dec16/">Cisco Firewall Flaw Exploited <span class="arr" aria-hidden="true">↓</span></a>
@@ -1188,6 +1188,23 @@ var THEATER_NAMES = {
   "africa":"Africa"
 };
 var REPORTS = [
+{
+  id:"houthi-jazan-power-station-dec18",
+  ts:"2026-12-18T18:52:00Z",
+  group:"Friday, December 18, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Houthi attack — Saudi energy infrastructure",
+  title:"Yemen's Houthis say they targeted energy facilities across Saudi Arabia (Reuters, Dec 18, 2026)",
+  headline:"Jazan Power Station Hit",
+  simple:"Yemen's Iran-aligned Houthis attacked an electricity distribution station in Al-Madaya, in Saudi Arabia's Jazan region, on Friday, December 18, 2026, the Saudi-led coalition said, Reuters reported. A Saudi Energy Ministry official told the Saudi Press Agency a hostile aerial projectile hit the station and set one transformer on fire; the fire was brought under control, no one was injured, and power was briefly disrupted for a very limited number of customers before service was restored. The Houthis separately claimed attacks on two refineries and two power stations in Riyadh and Jizan and a gas facility in the Eastern Province — Saudi Arabia has confirmed only the Jazan station attack.",
+  summary:"What happened — the coalition said on X the Houthis attacked an electricity distribution station in Jazan after Saudi civil defence warned of potential danger in the city (Reuters, Dec 18). The Energy Ministry official via SPA said an aerial projectile hit the Al-Madaya electrical load distribution station Friday, causing a fire in one transformer, controlled with no injuries and limited, quickly restored outages. Context — Houthi spokesman Yahya Saree claimed on Telegram attacks on two refineries and two power stations in Riyadh and Jizan plus a gas facility in the Eastern Province; Reuters reported the claim and the coalition's Jazan confirmation. Southern Saudi Arabia has come under repeated Houthi missile/drone attacks on military and energy infrastructure, including the 400,000 bpd Jazan refinery; this follows the Dec 16 Jazan power-plant projectile already on this dashboard. Contested/unconfirmed — the wider Riyadh/Eastern Province refinery, power-station and gas-facility claims are Houthi claims only; Saudi Arabia has not confirmed damage there, and the Houthi claim of fires/significant damage is unverified. Why this matters for the US: Saudi Arabia is a key US ally and the world's top crude exporter, and repeated Houthi strikes on its energy infrastructure widen the Iran-war front that threatens Gulf energy supplies and the Bab el-Mandeb shipping route.",
+  confidence:"High for the Jazan station attack, transformer fire, no injuries and limited outage — Saudi-led coalition statement reported by Reuters and Energy Ministry official via Saudi Press Agency. Low/unverified for the claimed Riyadh and Eastern Province strikes.",
+  flag:"Saudi Arabia has confirmed only the Jazan electricity station attack. The claimed refinery/gas-facility strikes elsewhere are Houthi claims, not confirmed.",
+  sources:[
+    {name:"Reuters — Yemen's Houthis say they targeted energy facilities across Saudi Arabia", date:"Dec 18, 2026", url:"https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/"}
+  ]
+},
 {
   id:"romania-tanker-fire-dec18",
   ts:"2026-12-18T13:02:00Z",
@@ -5959,6 +5976,26 @@ var REPORTS = [
 ];
 
 var UNVERIFIED = [
+  {
+    "id": "unverified-2026-12-18-iran-navy-two-tankers-hormuz-evening-claim",
+    "ts": "2026-12-18T21:02:00Z",
+    "group": "Friday, December 18, 2026",
+    "theater": "iran-gulf",
+    "severity": "medium",
+    "category": "Tanker mine-fire claim — Strait of Hormuz",
+    "status": "unverified",
+    "title": "Iran's navy says two oil tankers caught fire after hitting mines in eastern Strait of Hormuz (IRNA/Fars via Al Jazeera live coverage, Dec 18, 2026)",
+    "headline": "Two Tankers Claimed Burning",
+    "simple": "Iran's navy says two oil tankers caught fire Friday evening, December 18, 2026, after hitting naval mines in the eastern Strait of Hormuz — the first reported at 20:00 GMT via IRNA, a second at 21:02 GMT via Fars. Iran says both had switched off navigation/identification systems in a restricted area. No vessel was named, and no shipping agency, owner, UKMTO or CENTCOM confirmation has been reported.",
+    "claimBy": "Iran's navy, via IRNA (first tanker, 20:00 GMT) and Fars (second tanker, 21:02 GMT), relayed in Al Jazeera live coverage",
+    "claimText": "Two unnamed oil tankers caught fire after hitting naval mines in the eastern Strait of Hormuz on Friday evening after switching off navigation systems in the restricted area.",
+    "summary": "What is claimed — at 20:00 GMT Friday Dec 18 Iran's navy said via IRNA an oil tanker caught fire after hitting a sea mine in the eastern Strait of Hormuz, saying it hid its location, deactivated detection equipment and ignored warnings; at 21:02 GMT it said via Fars a second tanker caught fire after hitting a mine with navigation systems off in the restricted area east of the strait, the second that evening. Context — this follows Thursday's IRGC claim of four tankers burning in/around Hormuz and Reuters' report of at least eight tankers hit across the Middle East in 24 hours, already on this dashboard; CENTCOM has previously said primary Hormuz transit routes were cleared of mines and remain clear. Why this is unverified: neither vessel is named (no flag, owner or crew details), and there is no UKMTO warning, CENTCOM statement, owner/flag-state confirmation or independent imagery for these two Friday-evening incidents; the only source is Iran's navy via state/semi-official media. Why this matters for the US: if true, two more mine fires in Hormuz would further threaten the oil shipping route the US blockade and air cover are trying to keep open; if untrue, the claim itself is pressure on shipowners and insurers.",
+    "confidence": "Unverified — single belligerent source (Iran's navy via IRNA/Fars), no independent confirmation.",
+    "whyUnverified": "Neither vessel is named (no flag, owner or crew details), and there is no UKMTO warning, CENTCOM statement, owner/flag-state confirmation or independent imagery for these two Friday-evening incidents; the only source is Iran's navy via state/semi-official media (IRNA/Fars).",
+    "sources": [
+      {"name": "Al Jazeera live coverage Dec 18, 2026 relaying IRNA/Fars", "date": "Dec 18, 2026", "url": "https://aljazeeranow.vercel.app/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"}
+    ]
+  },
   {
     "id": "unverified-2026-12-15-irgc-third-drone-boat-claim",
     "ts": "2026-12-15T18:54:17Z",
