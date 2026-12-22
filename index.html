@@ -730,11 +730,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Tue Dec 22, 2026, 8:51 AM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 5:16 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">38 High</span></p>
+      <span class="hs-time">Updated Tue Dec 22, 2026, 1:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 11:40 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">38 High</span></p>
     </div>
-    <p class="hs-lede">A late-caught disclosure says Ivanti shut its cloud IT service worldwide Monday after attackers stole customer credentials and used them to enter Microsoft 365 accounts, search mailboxes, and set up persistent access — see <a href="https://conflictreadyusa.com/reports/ivanti-itsm-attack-dec21/">Ivanti Cloud Offline</a> — with Ivanti and Microsoft both saying AI automation sped up the attack and the service still offline Tuesday. No new UKMTO warning has followed Tuesday morning's two Khor Fakkan ship strikes, and no other new verified escalation was found in the last hour.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: A trusted IT vendor's stolen credentials reaching into US organizations' email and identity systems, on top of Tuesday's Gulf shipping strikes, pressures both US networks and the energy-shipping lanes the US depends on.</p>
+    <p class="hs-lede">A late-caught verified report says CSG, the billing and payments vendor behind major US cable, satellite, utility, and local-government bill pay, took its own systems offline Friday after what it believes was a sophisticated, AI-assisted cyberattack, with the FBI collaborating and services only coming back in stages since Sunday — see <a href="https://conflictreadyusa.com/reports/csg-forte-cyberattack-dec22/">Billing Systems Hacked</a> — and whether customer data was taken is still unconfirmed. No new UKMTO warning has followed Tuesday morning's two Khor Fakkan ship strikes, and no other new verified escalation was found in the last hour.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: A single vendor attack stalling bill pay for telecoms, utilities, and towns nationwide, on top of Tuesday's Gulf shipping strikes, pressures both everyday US infrastructure and the energy-shipping lanes the US depends on.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/iraq-strike-kills-four-dec21/">Iraq Strike Kills Four <span class="arr" aria-hidden="true">↓</span></a>
@@ -1191,6 +1191,24 @@ var THEATER_NAMES = {
   "americas":"Americas / Caribbean"
 };
 var REPORTS = [
+{
+  id:"csg-forte-cyberattack-dec22",
+  ts:"2026-12-22T17:40:00Z",
+  group:"Tuesday, December 22, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Cyberattack — CSG billing and payments vendor took systems offline, staged restoration under way",
+  title:"CSG Service Disruption Incident – Customer Update (CSG, Dec 22, 2026); attack disclosed Dec 18",
+  headline:"Billing Systems Hacked",
+  simple:"CSG, a company that runs billing and payment systems for US cable, satellite, utility, and local-government customers, said Friday, December 18, that it was the subject of what it believes was a sophisticated, AI-assisted cyberattack and took its own systems offline to protect customers. Its CSG Forte payments platform, which processes card and ACH bill payments, had been degraded since late Wednesday, December 16, and 26 of its 30 components were still degraded on December 19, when CSG said it was collaborating with the FBI. On Tuesday, December 22, CSG said services have been coming back online in stages since Sunday afternoon, with restoration timing varying by customer and platform; whether any customer data was taken is still unconfirmed.",
+  summary:"What happened — CSG Forte's status page first reported availability problems late Wednesday, December 16, 2026 (10:25 PM Pacific), and the company confirmed a security incident the following afternoon, engaging outside cybersecurity firms. On Friday, December 18, CSG said it was recently the subject of what it believes to be a sophisticated, AI-assisted cyberattack and, given the nature and speed of the attack, immediately took its systems offline to protect its customers and their customers; it said it was still assessing the nature, scope, and potential impact and could not yet draw conclusions about data. On Saturday, December 19, CSG said its teams and outside cybersecurity professionals were working around the clock and that it is collaborating with the FBI and other federal authorities; Forte's status page that evening still listed 26 of 30 components degraded, including online BillPay, card terminals, checkout, APIs, card authorizations, ACH processing, and settlement. CSG said Sunday, December 20, that services were beginning to come back online in stages, and in a Tuesday, December 22, 12:40 PM Eastern customer update it said it had reached an important milestone, with services continuing to return in stages since Sunday afternoon, restoration timing varying by customer and platform, and not all CSG customers affected. Reported customer impact — Xfinity and DISH each posted third-party vendor disruption notices affecting account access, billing, and online payments in the same window, and utilities and local governments using CSG Forte reported stalled bill payments; neither Xfinity nor DISH named CSG in its notice, so the link to those specific providers is reported, not confirmed by them. Contested / unconfirmed — the AI-assisted description is CSG's own stated belief, with no technical detail published on what role AI played; no attacker, entry method, ransom demand, or data theft has been confirmed, and CSG has given no date for full restoration. Confidence: Verified — CSG's own service-update page (Dec 22, 2026) confirms the disruption and staged restoration, and CSG's Dec 18-19 statements as quoted in contemporaneous reporting confirm the attack disclosure, systems taken offline, and FBI collaboration; AI role, attacker, and data impact unconfirmed. Why this matters for the US: one billing-and-payments vendor sitting behind major US telecoms, utilities, and local governments means a single attack can stall bill pay and account access for millions of Americans at once, in the week before Christmas, even without any provider's own network being breached.",
+  confidence:"Verified — CSG's own service-update page (Dec 22, 2026) confirms disruption and staged restoration; CSG's Dec 18-19 statements confirm attack disclosure, systems offline, and FBI collaboration. AI-assisted is CSG's stated belief; attacker and data impact unconfirmed.",
+  flag:"AI-assisted is CSG's own description with no technical detail published; Xfinity and DISH vendor notices did not name CSG; no attacker, ransom, or data theft confirmed and no full-restoration date given.",
+  sources:[
+    {name:"CSG — Service Disruption Incident Updates (customer update Dec 22, 12:40 PM EST)", date:"Dec 22, 2026", url:"https://www.csgi.com/csg-service-update"},
+    {name:"Growth Engineer — CSG pulls payment systems offline after what it calls an AI-assisted hack (quoting CSG Dec 18-19 statements)", date:"Dec 19, 2026", url:"https://growthengineer.ai/news/csg-takes-billing-and-payments-offline-after-ai-assisted-cyberattack"}
+  ]
+},
 {
   id:"ukmto-262-26-cargo-khor-fakkan-dec22",
   ts:"2026-12-22T11:16:00Z",
@@ -7233,6 +7251,8 @@ var UNVERIFIED = [
 var ALL_REPORTS = REPORTS.concat(UNVERIFIED);
 
 var GLOSSARY = {
+  "CSG Forte": "The payments arm of CSG Systems, a US billing-software company. CSG Forte processes card and bank-account bill payments for cable and satellite providers, utilities, and local governments — which is why its outage stalled bill pay far beyond one company.",
+  "ACH": "Automated Clearing House — the US bank-to-bank network that moves electronic payments such as online bill pay and direct deposit. When ACH processing is degraded, bank-account payments cannot be authorized or settled normally.",
   "ITSM": "IT Service Management \u2014 the software organizations use to run their IT help desk: support tickets, change requests, and asset records. Ivanti's cloud-hosted ITSM connects into customers' email and identity systems, which is why its stolen integration credentials mattered.",
   "Microsoft 365": "Microsoft's cloud productivity suite \u2014 Outlook email, Teams, SharePoint, and Office apps \u2014 run for an organization as a single tenant. Whoever signs in with valid credentials can reach its mailboxes and files.",
   "Entra ID": "Microsoft Entra ID (formerly Azure Active Directory) \u2014 Microsoft's cloud identity service that controls who and what can sign in to an organization's Microsoft 365 tenant, including applications acting as service principals.",
