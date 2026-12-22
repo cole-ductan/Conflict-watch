@@ -730,11 +730,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Mon Dec 21, 2026, 9:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 5:53 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">38 High</span></p>
+      <span class="hs-time">Updated Tue Dec 22, 2026, 4:51 AM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 2:13 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">38 High</span></p>
     </div>
-    <p class="hs-lede">The US Postal Service said Monday it is investigating and containing a cybersecurity incident after a cyber extortion group claimed it stole multiple USPS databases — see <a href="https://conflictreadyusa.com/reports/usps-cyber-incident-dec21/">Postal Cyber Incident</a>; USPS says systems remain operational and has not confirmed any data was stolen. In the Gulf, Iran's Revolutionary Guards' claim to have targeted a US Patriot system at Ali Al Salem air base in Kuwait still has no Kuwaiti or US damage or casualty confirmation — see <a href="https://conflictreadyusa.com/reports/kuwait-sirens-hostile-threats-dec21/">Kuwait Sirens Sound</a> — and the Saudi-led coalition said it destroyed a Houthi ballistic missile toward eastern Saudi Arabia and two drones toward Riyadh, <a href="https://conflictreadyusa.com/reports/saudi-missile-drones-intercepted-dec21/">Saudi Intercepts Missile, Drones</a>.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: a confirmed cyber incident at the Postal Service during peak holiday mail, an unconfirmed Iranian claim of firing on a US Patriot site in Kuwait, and Houthi missiles and drones toward Saudi Arabia all press on American infrastructure, forces, and partners at once.</p>
+    <p class="hs-lede">Iraq's security media authority said Tuesday that an oil tanker was struck by an unidentified projectile in Basra port — see <a href="https://conflictreadyusa.com/reports/tanker-hit-basra-port-dec22/">Tanker Hit Basra</a> — with no vessel, damage, or attacker reported, and Reuters said it was not yet clear whether it is the same incident as Monday's tanker hit off Faw. Orlando Health said Monday a cyber event disrupted several electronic systems and phone lines across its hospital network — see <a href="https://conflictreadyusa.com/reports/orlando-health-cyber-event-dec21/">Hospital Systems Down</a> — with ransomware, patient-data impact, and the attacker unconfirmed, while Iran's claim to have targeted a US Patriot system in Kuwait still has no US or Kuwaiti damage confirmation.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: a tanker struck at Iraq's main oil-export port and a cyber event downing systems and phones at a multi-state US hospital network press on American energy routes and critical infrastructure at once.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/iraq-strike-kills-four-dec21/">Iraq Strike Kills Four <span class="arr" aria-hidden="true">↓</span></a>
@@ -1192,6 +1192,23 @@ var THEATER_NAMES = {
 };
 var REPORTS = [
 {
+  id:"tanker-hit-basra-port-dec22",
+  ts:"2026-12-22T08:13:00Z",
+  group:"Tuesday, December 22, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Tanker attack — Basra port, Iraq",
+  title:"UKMTO says tanker hit off Iraq on Monday, Iraq says oil tanker struck by projectile (Reuters, Dec 22, 2026)",
+  headline:"Tanker Hit Basra",
+  simple:"Iraq's state security media authority said Tuesday, December 22, that an oil tanker was struck by an unidentified projectile in Basra port, near Faw port, Iraq's state news agency reported, according to Reuters. No vessel name, damage extent, casualties, or attacker were reported. Reuters said it was not immediately clear whether this was the same incident as the tanker UKMTO said was hit by two projectiles 32 nautical miles southeast of Faw on Monday, so this is carried as a separate Iraqi-official report with that overlap unconfirmed.",
+  summary:"What happened — Iraq's state security media authority said on Tuesday, December 22, 2026, that an oil tanker was struck by an unidentified projectile in Basra port, which lies near Faw port, Iraq's state news agency reported without providing further details, according to Reuters. What is not confirmed — The Iraqi statement named no vessel, flag, or owner, gave no damage extent or casualty figures, and identified no attacker or projectile type; no group has claimed the strike. Reuters said it was not immediately clear if it was the same incident UKMTO reported Tuesday as a delayed warning: a tanker struck on its starboard side by two unidentified projectiles 32 nautical miles southeast of Faw on Monday, December 21, with no casualties or environmental impact. Until officials clarify, the Basra-port report and the Monday Faw report may describe one vessel or two. Context — Basra is Iraq's main crude-export hub, and the report extends a run of projectile and drone hits on tankers off Iraq and around the Strait of Hormuz since December 20. Confidence: Verified that Iraq's security media authority reported a tanker struck in Basra port on Tuesday (Iraqi state news agency via Reuters, Dec 22, 2026); whether it is distinct from Monday's UKMTO Faw incident, and the vessel, damage, and attacker, are unconfirmed. Why this matters for the US: a tanker struck inside Iraq's main oil-export port threatens the crude shipping routes and energy prices American markets depend on, in the same northern Gulf waters where US forces operate.",
+  confidence:"Verified — Iraqi state security media authority statement via Iraqi state news agency and Reuters (Dec 22, 2026); not yet clear if distinct from UKMTO Warning 259-26 Monday Faw incident; vessel, damage, and attacker unconfirmed.",
+  flag:"May be the same incident as Monday's UKMTO Faw tanker hit — Reuters said that was not immediately clear. No vessel, damage, casualties, or attacker reported.",
+  sources:[
+    {name:"Reuters — UKMTO says tanker hit off Iraq on Monday, Iraq says oil tanker struck by projectile", date:"Dec 22, 2026", url:"https://www.reuters.com/world/middle-east/ukmto-says-tanker-hit-off-iraq-monday-iraq-says-oil-tanker-struck-by-projectile-2026-12-22/"}
+  ]
+},
+{
   id:"usps-cyber-incident-dec21",
   ts:"2026-12-21T23:53:00Z",
   group:"Monday, December 21, 2026",
@@ -1206,6 +1223,23 @@ var REPORTS = [
   flag:"Data theft not confirmed; USPS did not say whether data was stolen or whether this is linked to the Microsoft software weakness behind the wider government-agency hack wave.",
   sources:[
     {name:"Reuters — US Postal Service tackles cyber incident in wake of hacking group claims", date:"Dec 21, 2026", url:"https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"}
+  ]
+},
+{
+  id:"orlando-health-cyber-event-dec21",
+  ts:"2026-12-21T11:44:00Z",
+  group:"Monday, December 21, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Cyber event — Orlando Health hospital network systems and phones disrupted",
+  title:"'Cyber event' disrupts Orlando Health electronic systems, phone lines (FOX 35 Orlando, Dec 21, 2026)",
+  headline:"Hospital Systems Down",
+  simple:"Orlando Health said early Monday, December 21, that it experienced a cyber event disrupting several electronic systems and phone lines, and that it is working to restore affected systems, FOX 35 Orlando reported from the health system's notice. Orlando Health did not say how many facilities were affected, whether ransomware was involved, or whether patient information was taken. Its Alabama subsidiary Baptist Health described the parent company's incident as a cyberattack, according to local reporting; no attacker has been named.",
+  summary:"What happened — Orlando Health reported early Monday, December 21, 2026, on its social media accounts and website that it experienced a cyber event and is working diligently to restore affected systems, FOX 35 Orlando reported; the outage is impacting several electronic systems and phone lines, and updates will be shared as available. What is not confirmed — Orlando Health did not say how many of its facilities were affected, which systems beyond electronic systems and phone lines were down, whether appointments or emergency care were changed, whether ransomware was involved, or whether patient information was accessed or taken. Its Alabama subsidiary Baptist Health told local station WVTM 13 its parent company had fallen victim to a cyberattack, while Orlando Health's own wording remained cyber event; no group has been confirmed as responsible and no actor has been named by the health system. Context — Orlando Health operates hospitals across Central Florida and, through Baptist Health, in Alabama, so a systems-and-phones outage can slow scheduling, records access, and patient contact across two states even without a confirmed data theft. Confidence: Verified that Orlando Health confirmed a cyber event disrupting several electronic systems and phone lines (Orlando Health notice via FOX 35 Orlando, Dec 21, 2026); cause, ransomware involvement, data impact, and attacker unconfirmed. Why this matters for the US: hospital networks are critical US infrastructure, and a cyber event knocking out systems and phones across a multi-state health system is the kind of disruption that can delay care and expose patient data even before any theft is confirmed.",
+  confidence:"Verified — Orlando Health notice quoted by FOX 35 Orlando (Dec 21, 2026); Baptist Health cyberattack wording via WVTM 13 local reporting; cause, ransomware, data impact, and attacker unconfirmed.",
+  flag:"Orlando Health said cyber event, not attack; no facility count, ransomware, patient-data impact, or attacker confirmed.",
+  sources:[
+    {name:"FOX 35 Orlando — 'Cyber event' disrupts Orlando Health electronic systems, phone lines", date:"Dec 21, 2026", url:"https://fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines"}
   ]
 },
 {
@@ -1291,6 +1325,23 @@ var REPORTS = [
   flag:"Attacker unknown; vessel name unconfirmed by UKMTO/ADNOC; damage unknown at time of report.",
   sources:[
     {name:"UKMTO — Warning 258-26 ATTACK, 8NM north of Sohar, Oman", date:"Dec 21, 2026", url:"https://www.ukmto.org/-/media/ukmto/products/20261221-ukmto_warning_258-26.pdf?rev=17a590ac3ed44781817bdccaaa9bbfa9"}
+  ]
+},
+{
+  id:"ukmto-259-26-tanker-al-faw-dec21",
+  ts:"2026-12-21T09:45:00Z",
+  group:"Monday, December 21, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Tanker attack — northern Gulf off Iraq, UKMTO Warning 259-26",
+  title:"Tanker hit off Iraq's Faw on Monday, no casualties, UKMTO says (Reuters via Arab News, Dec 22, 2026)",
+  headline:"Tanker Hit Off Faw",
+  simple:"A tanker was struck by two unknown projectiles on its starboard side about 32 nautical miles southeast of Iraq's Faw on Monday, December 21, British navy agency UK Maritime Trade Operations (UKMTO) said Tuesday, December 22, in Warning 259-26, a delayed report of the incident. No casualties or environmental impact were reported. UKMTO named no vessel, flag, owner, or attacker. It is a separate incident from the tanker hit 22.5 nautical miles south of Al Faw on December 20 (Warning 255-26), and it extends the run of projectile hits on merchant ships in the northern Gulf and around the Strait of Hormuz since December 20.",
+  summary:"What happened — A tanker was struck on Monday, December 21, 2026, 32 nautical miles southeast of Iraq's Faw by two unknown projectiles that hit its starboard side, British navy agency UKMTO said on Tuesday, December 22, Reuters reported. UKMTO Warning 259-26, issued as a delayed (time-late) report at 10:18 AM Gulf time on December 22, says no casualties or environmental impact were reported, and vessels were advised to transit with caution and report suspicious activity while authorities investigate. What is not confirmed — UKMTO did not name the tanker, its flag or owner, the projectile type, the extent of damage, or who fired; no group has claimed the attack. Context — This is distinct from Warning 255-26, the tanker damaged by an unknown projectile 22.5 nautical miles south of Al Faw on December 20, and it follows UKMTO-confirmed hits inside the Strait of Hormuz on December 20 (Warnings 256-26 and 257-26) and off Sohar, Oman, on December 21 (Warning 258-26) — a widening pattern of attacks on merchant shipping from Iraq's oil-export approaches through Hormuz to the Gulf of Oman. Confidence: Verified — UKMTO Warning 259-26 via Reuters (Dec 22, 2026); vessel identity, damage extent, and attacker unconfirmed. Why this matters for the US: repeated projectile hits on tankers serving Iraq's crude-export lanes and transiting Hormuz threaten the Gulf shipping and energy routes American markets depend on, pushing up insurance and fuel-price risk even when no crew are hurt.",
+  confidence:"Verified — UKMTO Warning 259-26 (delayed report issued Dec 22, 2026) via Reuters; vessel identity, damage extent, and attacker unconfirmed.",
+  flag:"Attacker unknown; vessel unnamed by UKMTO; no casualties or environmental impact reported.",
+  sources:[
+    {name:"Reuters via Arab News — Tanker hit off Iraq's Faw on Monday, no casualties, UKMTO says", date:"Dec 22, 2026", url:"https://arabnews-pk.maestronewsroom.com/middle-east/tanker-hit-off-iraqs-faw-on-monday-no-casualties-ukmto-says-3010726"}
   ]
 },
 {
