@@ -730,16 +730,16 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Tue Dec 22, 2026, 10:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 4:50 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">38 High</span></p>
+      <span class="hs-time">Updated Tue Dec 22, 2026, 11:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 4:50 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">39 High</span></p>
     </div>
-    <p class="hs-lede">The Saudi-led coalition said Tuesday evening CT that its air defences intercepted and destroyed a Houthi cruise missile toward western Saudi Arabia and, shortly afterwards, a Houthi drone toward the same western region, see <a href="https://conflictreadyusa.com/reports/saudi-cruise-drone-western-dec22/">Cruise Missile Downed</a> — the second straight day of reported Houthi fire at Saudi territory, after the Riyadh-region drones, eastern ballistic missile, and western drone the coalition reported earlier Tuesday. The coalition named no intended target and reported no casualties or damage, and no new UKMTO warning beyond 264-26 was found Tuesday evening.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: a cruise missile fired toward western Saudi Arabia threatens a core US partner and its Red Sea ports and energy sites, and continued daily launches raise the risk of a hit on infrastructure US trade and forces in the region depend on.</p>
+    <p class="hs-lede">Two late-caught verified developments from Tuesday: CISA added two actively exploited flaws — in the ServiceNow AI Platform and in Apple iOS/iPadOS — to its Known Exploited Vulnerabilities catalog with a December 25 federal patch deadline, see <a href="https://conflictreadyusa.com/reports/cisa-kev-servicenow-ios-dec22/">Two Flaws Exploited</a>; and Qatar's Nakilat confirmed its jointly-owned LNG carrier Al Shamal was hit by an unidentified object in the Arabian Gulf on Tuesday, damaging the ship with no crew injured, see <a href="https://conflictreadyusa.com/reports/al-shamal-lng-hit-dec22/">Al Shamal Hit</a>. No new UKMTO warning beyond 264-26 was found Tuesday night, and the Saudi coalition's Tuesday-evening cruise missile and drone interceptions toward western Saudi Arabia remain the latest brief on the dashboard.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: an unauthenticated code-execution flaw in software federal agencies run, plus a targeted iPhone flaw, must be patched by Christmas Day, while another Qatari gas carrier hit in the Gulf keeps pressure on the energy shipping US prices depend on.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
+      <a class="hs-link" href="https://conflictreadyusa.com/reports/cisa-kev-servicenow-ios-dec22/">Two Flaws Exploited <span class="arr" aria-hidden="true">↓</span></a>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/iraq-strike-kills-four-dec21/">Iraq Strike Kills Four <span class="arr" aria-hidden="true">↓</span></a>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/cisco-firewall-flaw-exploited-dec16/">Cisco Firewall Flaw Exploited <span class="arr" aria-hidden="true">↓</span></a>
-      <a class="hs-link" href="https://conflictreadyusa.com/reports/ukmto-250-26-tanker-djibouti-dec16/">Tanker Sunk Off Djibouti <span class="arr" aria-hidden="true">↓</span></a>
     </div>
   </section>
 
@@ -1243,6 +1243,41 @@ var REPORTS = [
   flag:"Blockade enforcement, not a new front — the eighth disabling CENTCOM reports since July; crew unharmed, cargo/owner/destination undisclosed, no Iranian comment in the statement.",
   sources:[
     {name:"CENTCOM via DVIDS — U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman", date:"Dec 22, 2026", url:"https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"}
+  ]
+},
+{
+  id:"cisa-kev-servicenow-ios-dec22",
+  ts:"2026-12-22T20:19:00Z",
+  group:"Tuesday, December 22, 2026",
+  theater:"cyber-homeland",
+  severity:"high",
+  category:"Actively exploited flaws — ServiceNow AI Platform and Apple iOS/iPadOS added to CISA KEV, federal deadline Dec 25",
+  title:"CISA Adds Two Known Exploited Vulnerabilities to Catalog (CISA, Dec 22, 2026)",
+  headline:"Two Flaws Exploited",
+  simple:"The US Cybersecurity and Infrastructure Security Agency (CISA) said Tuesday, December 22, 2026, that it added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog based on evidence of active exploitation: CVE-2026-138442, an unsafe-reflection flaw in the ServiceNow AI Platform, and CVE-2026-145459, a SQL injection flaw in Apple iOS and iPadOS. Federal civilian agencies must remediate both by December 25, 2026, and check whether attackers compromised their systems before patching. The ServiceNow flaw can let an unauthenticated attacker escape the platform's script sandbox and run code, and Apple says the iPhone/iPad flaw may have been exploited against specific targeted individuals; the fix is iOS and iPadOS 27.3.1.",
+  summary:"What happened — CISA announced on Tuesday, December 22, 2026, that it had added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog based on evidence of active exploitation: CVE-2026-138442, a ServiceNow AI Platform unsafe reflection vulnerability, and CVE-2026-145459, an Apple iOS and iPadOS SQL injection vulnerability. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Under Binding Operational Directive 26-04, federal civilian agencies must prioritize rapid remediation and check whether threat actors compromised their systems before the patch was applied; both entries carry a December 25, 2026 remediation deadline and a forensic-triage requirement, per the KEV catalog entries. The flaws — The ServiceNow flaw (CWE-470, unsafe reflection) can let an unauthenticated attacker bypass the platform's script sandbox restrictions and execute code on a ServiceNow AI Platform instance; ServiceNow scored it 9.3 (CVSS v4.0) and self-hosted customers need a patched build. The Apple flaw sits in MobileBackup: processing a maliciously crafted SQLite database may lead to arbitrary code execution, Apple said in its iOS 27.3.1 advisory, adding that it is aware of a report the flaw may have been exploited against specific targeted individuals on iOS versions before 27.3. What is not confirmed — CISA did not name the attackers, say how many organizations have been hit, or confirm ransomware use (listed as unknown for both entries), and no public proof-of-concept exploit had been confirmed as of late Tuesday. Confidence: Verified — CISA's own December 22, 2026 alert confirms both KEV additions on evidence of active exploitation; flaw mechanics, scores, and the targeted-exploitation report are attributed to ServiceNow and Apple advisories as reported Dec 22. Why this matters for the US: ServiceNow runs workflow and IT systems across federal agencies and large US employers, and iPhones and iPads are in the pockets of US officials and executives — two actively exploited flaws with a three-day Christmas-week federal patch deadline leave a short window for attackers already using them.",
+  confidence:"Verified — CISA's own alert (Dec 22, 2026) confirms both flaws were added to the KEV catalog based on evidence of active exploitation, with a Dec 25, 2026 federal remediation deadline. Attacker identity, victim count, and ransomware use are unconfirmed; flaw details are attributed to ServiceNow and Apple.",
+  flag:"CISA did not name attackers or victim counts; ransomware use listed as unknown for both CVEs. Apple said the iOS flaw may have been exploited against specific targeted individuals — that is Apple's stated awareness of a report, not a confirmed victim list.",
+  sources:[
+    {name:"CISA — CISA Adds Two Known Exploited Vulnerabilities to Catalog", date:"Dec 22, 2026", url:"https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"}
+  ]
+},
+{
+  id:"al-shamal-lng-hit-dec22",
+  ts:"2026-12-22T19:30:00Z",
+  group:"Tuesday, December 22, 2026",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"LNG carrier hit — Arabian Gulf, unidentified object, no crew injured",
+  title:"“Al Shamal” – Vessel incident in the Arabian Gulf (Nakilat, Dec 22, 2026)",
+  headline:"Al Shamal Hit",
+  simple:"Qatar Gas Transport Company (Nakilat) confirmed Tuesday, December 22, 2026, that its jointly-owned liquefied natural gas (LNG) carrier Al Shamal was hit by an unidentified object in the Arabian Gulf. Nakilat said none of the crew were injured, the vessel sustained damage, and assessments of the full extent of the damage and any potential pollution or environmental impact are ongoing. Nakilat did not say what hit the ship, exactly where in the Gulf it happened, or who was responsible.",
+  summary:"What happened — Qatar Gas Transport Company (Nakilat) confirmed in a statement Tuesday, December 22, 2026, carried by the Qatar News Agency, that its jointly-owned LNG carrier Al Shamal was hit by an unidentified object in the Arabian Gulf on Tuesday. Nakilat said none of the crew members onboard were injured, the vessel sustained damage, and assessment of any potential pollution or environmental impact remains ongoing, with the full extent of the damage still being assessed. The company said it considers any action that jeopardizes the safety of seafarers and commercial shipping unacceptable and remains in direct contact with the vessel's ship manager. What is not confirmed — Nakilat did not specify what kind of object struck the carrier, the vessel's exact position, or who was responsible, and neither Nakilat nor Qatari authorities had attributed blame by Tuesday evening; no UKMTO warning naming this incident had been found as of Tuesday night CT. Context — Regional reporting counts Al Shamal as at least the fourth Nakilat-linked Qatari LNG tanker struck in Gulf waters in less than two months, after Al Kharsaah near the Strait of Hormuz on December 14, Umm Slal on December 7, and Al Mayeda in late October, all already tracked on this dashboard. It is a separate incident from the LNG tanker and cargo ship UKMTO reported struck off Khor Fakkan, UAE, in the Gulf of Oman on Tuesday morning. Confidence: Verified — Nakilat's own statement (Dec 22, 2026, via Qatar News Agency) confirms the hit, the damage, and that no crew were injured; the object, exact location, and responsibility are unconfirmed. Why this matters for the US: Qatar is a major US partner and one of the world's largest LNG exporters, and repeated strikes on its gas carriers in the Gulf threaten the energy shipping that global prices — and US consumers — depend on, while raising the risk of a wider confrontation involving a country that hosts US forces.",
+  confidence:"Verified — Nakilat's own statement (Dec 22, 2026, via Qatar News Agency) confirms its jointly-owned LNG carrier Al Shamal was hit by an unidentified object in the Arabian Gulf, sustained damage, and had no crew injuries. Object type, exact location, and responsibility are unconfirmed.",
+  flag:"Nakilat gave no exact location, object type, or attribution; no UKMTO warning naming this incident found as of Tuesday night CT. Separate from Tuesday morning's UKMTO 261-26/262-26 strikes off Khor Fakkan in the Gulf of Oman.",
+  sources:[
+    {name:"Nakilat — “Al Shamal” – Vessel incident in the Arabian Gulf", date:"Dec 22, 2026", url:"https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"},
+    {name:"Qatar News Agency via Fana News — Nakilat Says Its Al Shamal Vessel Had Incident in Arabian Gulf", date:"Dec 22, 2026", url:"https://www.fananews.com/language/en/nakilat-says-its-al-shamal-vessel-had-incident-in-arabian-gulf/"}
   ]
 },
 {
