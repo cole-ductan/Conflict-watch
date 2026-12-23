@@ -730,11 +730,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Wed Dec 23, 2026, 1:51 PM CT</span>
+      <span class="hs-time">Updated Wed Dec 23, 2026, 3:51 PM CT</span>
       <p class="hs-meta"><span id="hsLatest">Latest 6:00 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">39 High</span></p>
     </div>
-    <p class="hs-lede">One late-caught verified development Wednesday: a Finnish fighter jet shot down a suspected missile or drone over central Finland at 3:55 AM CT after it crossed into Finnish airspace from the east, Finland's military said — no injuries, and Finland has not said whether it came from Russia, see <a href="https://conflictreadyusa.com/reports/finland-shoots-down-object-dec23/">Finland Downs Object</a>. It adds a NATO eastern-flank airspace incident to a day already carrying two Basra tanker hits and an intercepted Houthi drone toward Riyadh.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: Finland is a NATO treaty ally, so a shootdown of an unidentified object inside its airspace tests alliance air defences and raises miscalculation risk on Russia's border.</p>
+    <p class="hs-lede">One new verified development Wednesday afternoon: CISA added four actively exploited software flaws — two in Six Apart Movable Type and two in Quantum CatDV Server — to its Known Exploited Vulnerabilities catalog, with federal agencies given until December 26 to patch, see <a href="https://conflictreadyusa.com/reports/cisa-kev-four-flaws-dec23/">Four Flaws Exploited</a>. It is the second straight day of holiday-week KEV additions, after Tuesday's ServiceNow and Apple iPhone/iPad flaws, on a day that also carried two Basra tanker hits, an intercepted drone toward Riyadh, and Finland shooting down an unidentified object.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: flaws already being exploited that can give an attacker without a login command execution or an administrator account are a direct route into US government and company systems over Christmas, when defender staffing is thin.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/cisa-kev-servicenow-ios-dec22/">Two Flaws Exploited <span class="arr" aria-hidden="true">↓</span></a>
@@ -1191,6 +1191,23 @@ var THEATER_NAMES = {
   "americas":"Americas / Caribbean"
 };
 var REPORTS = [
+{
+  id:"cisa-kev-four-flaws-dec23",
+  ts:"2026-12-23T20:39:00Z",
+  group:"Wednesday, December 23, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Actively exploited flaws — Six Apart Movable Type and Quantum CatDV Server added to CISA KEV, federal deadline Dec 26",
+  title:"CISA Adds Four Known Exploited Vulnerabilities to Catalog (CISA, Dec 23, 2026)",
+  headline:"Four Flaws Exploited",
+  simple:"The US Cybersecurity and Infrastructure Security Agency (CISA) said Wednesday, December 23, 2026, that it added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog: two in Six Apart Movable Type, a website publishing system, and two in Quantum CatDV Server, a media-library server. CISA lists flaws in the KEV catalog based on evidence of active exploitation, and said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Federal civilian agencies must remediate them by December 26, 2026. One Movable Type flaw can let an attacker without a login run operating-system commands, and one CatDV flaw can let an unauthenticated attacker create accounts, including administrator accounts.",
+  summary:"What happened — CISA announced on Wednesday, December 23, 2026, that it had added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-125615, a Six Apart Movable Type OS command injection vulnerability; CVE-2026-144980, a Six Apart Movable Type observable discrepancy vulnerability; CVE-2026-156441, a Quantum CatDV Server missing-authentication-for-critical-function vulnerability; and CVE-2026-156442, a Quantum CatDV Server SQL injection vulnerability. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Under Binding Operational Directive 26-04, federal civilian agencies must prioritize rapid remediation of KEV flaws on publicly exposed assets that grant total control after exploitation, and check whether threat actors compromised their systems before the patch was applied; the four entries carry a December 26, 2026 remediation deadline. The flaws — the Movable Type command-injection flaw sits in the install wizard and can let an unauthenticated remote attacker run commands, while the CatDV missing-authentication flaw can let a remote unauthenticated attacker create a user account, including an administrator account; the remaining two flaws allow information disclosure through Movable Type's Data API and SQL injection by a highly privileged CatDV user. What is not confirmed — CISA did not name who is exploiting the flaws, how many organizations have been hit, or whether any US agency or company has been breached through them; the active-exploitation finding is CISA's. Context — it is the second straight day of KEV additions with a holiday-week federal deadline, after CISA added ServiceNow AI Platform and Apple iOS/iPadOS flaws on December 22 with a December 25 deadline. Confidence: Verified that CISA added the four named vulnerabilities to the KEV catalog on Dec 23, 2026, with a Dec 26, 2026 federal remediation deadline (CISA alert, Dec 23, 2026); the attackers and any victims are not named. Why this matters for the US: actively exploited flaws that can hand an unauthenticated attacker command execution or an administrator account are a direct route into US government and company systems over the Christmas holiday, when staffing is thin — which is why CISA gave federal agencies only until December 26 to patch.",
+  confidence:"Verified that CISA added the four named vulnerabilities to the KEV catalog on Dec 23, 2026, with a Dec 26, 2026 federal remediation deadline (CISA alert, Dec 23, 2026); the attackers and any victims are not named.",
+  flag:"CISA did not name who is exploiting the flaws or any victims; active-exploitation finding is CISA's. Products are narrower in use than the Dec 22 ServiceNow/iOS additions.",
+  sources:[
+    {name:"CISA — CISA Adds Four Known Exploited Vulnerabilities to Catalog (Dec 23, 2026)", date:"Dec 23, 2026", url:"https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"}
+  ]
+},
 {
   id:"basra-two-tankers-hit-dec23",
   ts:"2026-12-23T12:00:00Z",
