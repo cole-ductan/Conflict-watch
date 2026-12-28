@@ -739,11 +739,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Mon Dec 28, 2026, 12:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 8:00 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">41 High</span></p>
+      <span class="hs-time">Updated Mon Dec 28, 2026, 1:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 1:47 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">41 High</span></p>
     </div>
-    <p class="hs-lede">Cuba has severed diplomatic relations with the United States and ordered US diplomats out after Monday's US strike on Havana, Foreign Minister Bruno Rodríguez Parrilla announced Monday morning, also halting deportation-return flights and requesting emergency UN meetings (<a href="https://conflictreadyusa.com/reports/cuba-cuts-ties-dec28/">Cuba Cuts Ties</a>). It follows two UKMTO-confirmed tanker strikes in the Strait of Hormuz — a bridge hit east of Kumzar early Monday that injured one crew member (<a href="https://conflictreadyusa.com/reports/ukmto-275-26-tanker-kumzar-dec28/">Kumzar Tanker Hit</a>) and a time-late warning for an outbound tanker struck Saturday (<a href="https://conflictreadyusa.com/reports/ukmto-274-26-tanker-hormuz-dec26/">Outbound Tanker Hit</a>). No Cuban military retaliation and no attacker in either tanker warning had been reported.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: expelling US diplomats 90 miles from Florida removes the embassy safety channel for Americans and stalls deportation returns, while Hormuz tanker strikes keep energy-price and shipping pressure on US consumers.</p>
+    <p class="hs-lede">CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog Monday afternoon — in SonicWall SMA1000 remote-access appliances, Six Apart Movable Type, and Rocket Terminal Emulator — with a December 31 federal patch deadline and no attacker or victims named (<a href="https://conflictreadyusa.com/reports/cisa-kev-three-flaws-dec28/">Three Flaws Exploited</a>). It follows Cuba severing diplomatic relations with the United States and ordering US diplomats out after Monday's US strike on Havana (<a href="https://conflictreadyusa.com/reports/cuba-cuts-ties-dec28/">Cuba Cuts Ties</a>), and two UKMTO-confirmed tanker strikes in the Strait of Hormuz, including a bridge hit east of Kumzar that injured one crew member (<a href="https://conflictreadyusa.com/reports/ukmto-275-26-tanker-kumzar-dec28/">Kumzar Tanker Hit</a>). No Cuban military retaliation had been reported.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: an actively exploited bypass in remote-access appliances is a direct route into US government and company networks over the holidays, while expelling US diplomats 90 miles from Florida removes the embassy safety channel for Americans.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/us-strikes-havana-dec28/">US Strikes Havana <span class="arr" aria-hidden="true">↓</span></a>
@@ -1274,6 +1274,22 @@ var THEATER_NAMES = {
   "americas":"Americas / Caribbean"
 };
 var REPORTS = [
+{
+  id:"cisa-kev-three-flaws-dec28",
+  ts:"2026-12-28T19:47:00Z",
+  group:"Monday, December 28, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Actively exploited flaws — SonicWall SMA1000, Six Apart Movable Type and Rocket Terminal Emulator added to CISA KEV, federal deadline Dec 31",
+  title:"CISA Adds Three Known Exploited Vulnerabilities to Catalog (CISA, Dec 28, 2026)",
+  headline:"Three Flaws Exploited",
+  simple:"The US Cybersecurity and Infrastructure Security Agency (CISA) said Monday, December 28, 2026, that it added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog, based on evidence of active exploitation: a code injection flaw in Six Apart Movable Type, a website publishing system; an authentication bypass in SonicWall SMA1000 remote-access appliances; and a missing-authentication flaw in Rocket Software's Rocket Terminal Emulator. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. The catalog entries carry a December 31, 2026 federal remediation deadline. CISA did not name who is exploiting the flaws or any victims.",
+  summary:"What happened — CISA announced on Monday, December 28, 2026, that it had added three vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog based on evidence of active exploitation: CVE-2026-139968, a Six Apart Movable Type code injection vulnerability; CVE-2026-152654, a SonicWall SMA1000 Appliances authentication bypass using an alternate path or channel in the management console REST API; and CVE-2026-155261, a Rocket Software Rocket Terminal Emulator missing-authentication-for-critical-function vulnerability. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise, and the catalog entries carry a December 31, 2026 remediation deadline for federal civilian agencies. Under Binding Operational Directive 26-04, agencies must prioritize rapid remediation of KEV flaws on publicly exposed assets that grant total control after exploitation and check whether threat actors compromised their systems before the patch was applied. The flaws — the Movable Type code injection can let a remote attacker without a login run code on the web server; the SonicWall flaw bypasses authentication in the management console of a remote-access appliance; and the Rocket Terminal Emulator flaw can let a remote unauthenticated attacker use the application as a proxy to open connections to networks and hosts that would otherwise be unreachable. What is not confirmed — CISA did not name who is exploiting the flaws, how many organizations have been hit, or whether any US agency or company has been breached through them; ransomware use is listed as unknown, and the active-exploitation finding is CISA's. Context — it is the third KEV batch in a week, after CISA added ServiceNow and Apple flaws on December 22 and four Movable Type and Quantum CatDV flaws on December 23. Confidence: Verified that CISA added the three named vulnerabilities to the KEV catalog on Dec 28, 2026, with a Dec 31, 2026 federal remediation deadline (CISA alert, Dec 28, 2026); the attackers and any victims are not named. Why this matters for the US: actively exploited flaws in a remote-access appliance, a publishing system, and a terminal emulator are direct routes into US government and company networks during the holiday week, which is why federal agencies have only until December 31 to patch.",
+  confidence:"Verified that CISA added the three named vulnerabilities to the KEV catalog on Dec 28, 2026, with a Dec 31, 2026 federal remediation deadline (CISA alert, Dec 28, 2026); attackers and victims not named, ransomware use unknown.",
+  sources:[
+    {name:"CISA — CISA Adds Three Known Exploited Vulnerabilities to Catalog (Dec 28, 2026)", date:"Dec 28, 2026", url:"https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"}
+  ]
+},
 {
   id:"cuba-cuts-ties-dec28",
   ts:"2026-12-28T14:00:00Z",
@@ -8075,6 +8091,8 @@ var UNVERIFIED = [
 var ALL_REPORTS = REPORTS.concat(UNVERIFIED);
 
 var GLOSSARY = {
+  "authentication bypass": "A flaw that lets an attacker skip the login check entirely and reach functions meant only for signed-in users or administrators — on a remote-access appliance, that can mean control of the gateway into an organization's network.",
+  "code injection": "A flaw that lets an attacker feed their own code into a program so the server runs it — here, without needing a login — giving the attacker control of that server.",
   "diplomatic relations": "Formal government-to-government ties between two countries, normally run through embassies. Severing them closes that channel: ambassadors and diplomats are withdrawn or expelled, consular help for citizens shrinks, and crisis communication has to go through third countries.",
   "repatriation flights": "Flights that return people to their home country — here, US flights returning deported Cuban migrants to Cuba under migration agreements between the two governments.",
   "EHR": "Electronic health record — the digital system a hospital, clinic, or nursing home uses to store and share patient or resident records, medication orders, and care notes. When an EHR goes offline, staff fall back on paper downtime procedures until it returns.",
