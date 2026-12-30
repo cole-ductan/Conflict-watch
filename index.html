@@ -739,11 +739,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Wed Dec 30, 2026, 9:51 AM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 8:40 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">42 High</span></p>
+      <span class="hs-time">Updated Wed Dec 30, 2026, 3:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 1:30 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">42 High</span></p>
     </div>
-    <p class="hs-lede">Israel struck a vehicle near Tripoli in northern Lebanon at about 8:40 AM CT Wednesday, saying it was a weapons shipment intended for <button type="button" class="term" data-term="Hezbollah">Hezbollah</button> transported in a civilian vehicle — a rare deep strike far from the southern front; Lebanon's state news agency reported no casualties, and whether the bus carried weapons has not been independently verified (<a href="https://conflictreadyusa.com/reports/israel-tripoli-hezbollah-arms-dec30/">Tripoli Arms Strike</a>).</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: strikes on Hezbollah's rearmament deep inside Lebanon raise the risk of a wider Israel-Hezbollah fight around a close US ally, one that could draw in US forces and assets across the region.</p>
+    <p class="hs-lede">CISA added eight actively exploited flaws to its KEV catalog at 1:30 PM CT Wednesday — three in Trellix HX Console, four in PaperCut NG/MF and one in Broadcom VMware vCenter (<a href="https://conflictreadyusa.com/reports/cisa-kev-eight-flaws-dec30/">Eight Flaws Exploited</a>). It is the third KEV batch in three days, and CISA named no attackers or victims.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: flaws in a security console, print servers and virtual-server control software are proven routes into US government and company networks during the holiday week.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/centcom-mine-drone-dec28/">Mine Drone Destroyed <span class="arr" aria-hidden="true">↓</span></a>
@@ -1274,6 +1274,23 @@ var THEATER_NAMES = {
   "americas":"Americas / Caribbean"
 };
 var REPORTS = [
+{
+  id:"cisa-kev-eight-flaws-dec30",
+  ts:"2026-12-30T19:30:00Z",
+  group:"Wednesday, December 30, 2026",
+  theater:"cyber-homeland",
+  severity:"medium",
+  category:"Actively exploited flaws — Trellix HX Console, PaperCut NG/MF and Broadcom VMware vCenter added to CISA KEV",
+  title:"CISA Adds Eight Known Exploited Vulnerabilities to Catalog (CISA, Dec 30, 2026)",
+  headline:"Eight Flaws Exploited",
+  simple:"The US Cybersecurity and Infrastructure Security Agency (CISA) said Wednesday, December 30, 2026, that it added eight vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog, based on evidence of active exploitation: three flaws in Trellix HX Console, a security tool used to hunt threats on company computers; four flaws in PaperCut NG/MF print-management servers; and one command-injection flaw in Broadcom VMware vCenter, software companies use to run fleets of virtual servers. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. CISA did not name who is exploiting the flaws or any victims.",
+  summary:"What happened — CISA announced at 1:30 PM CT on Wednesday, December 30, 2026, that it had added eight vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog based on evidence of active exploitation: CVE-2026-13403, a Trellix HX Console server-side request forgery vulnerability; CVE-2026-107101, a Trellix HX Console authentication bypass by spoofing vulnerability; CVE-2026-107105, a Trellix HX Console authentication bypass using an alternate path or channel vulnerability; CVE-2026-94182, a PaperCut NG/MF weak authentication vulnerability; CVE-2026-160616, a PaperCut NG/MF insufficient granularity of access control vulnerability; CVE-2026-160618, a PaperCut MF external control of file name or path vulnerability; CVE-2026-160619, a PaperCut MF deserialization of untrusted data vulnerability; and CVE-2026-149566, a Broadcom VMware vCenter OS command injection vulnerability. CISA said these vulnerability types are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Under Binding Operational Directive 26-04, federal civilian agencies must prioritize rapid remediation of KEV flaws and check whether threat actors compromised their systems before the patch was applied. Context — the four PaperCut entries follow the targeted attacks on internet-facing PaperCut NG/MF servers already carded Dec 28; this is the third KEV batch in three days, after Dec 28 and Dec 29. What is not confirmed — CISA did not name who is exploiting the flaws, how many organizations have been hit, or whether any US agency or company has been breached through them; the active-exploitation finding is CISA's. Confidence: Verified that CISA added the eight named vulnerabilities to the KEV catalog on Dec 30, 2026 (CISA alert, Dec 30, 2026, 1:30 PM CT); the attackers and any victims are not named. Why this matters for the US: actively exploited flaws in a security console, print-management servers and the control plane for virtual servers are direct routes into US government and company networks during the holiday week.",
+  confidence:"Verified that CISA added the eight named vulnerabilities to the KEV catalog on Dec 30, 2026 (CISA alert, Dec 30, 2026); attackers and victims not named.",
+  flag:"Rated Medium for the US: eight actively exploited flaws in Trellix HX Console, PaperCut NG/MF and VMware vCenter — routes into US government and company networks, with no specific US victim named.",
+  sources:[
+    {name:"CISA — CISA Adds Eight Known Exploited Vulnerabilities to Catalog (original)", date:"Dec 30, 2026", url:"https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4380ca4"}
+  ]
+},
 {
   id:"israel-tripoli-hezbollah-arms-dec30",
   ts:"2026-12-30T14:40:00Z",
