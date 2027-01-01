@@ -739,11 +739,11 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Fri Jan 1, 2027, 12:51 AM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 4:56 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">42 High</span></p>
+      <span class="hs-time">Updated Fri Jan 1, 2027, 10:31 AM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 10:04 AM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">42 High</span></p>
     </div>
-    <p class="hs-lede">A late-caught verified development from Thursday, December 31, 2026 joins the dashboard — Virginia declared a cyber state of emergency (Executive Order 27) and activated National Guard cyber personnel after weeks of attacks on state agencies, the fifth state to do so in December — see <a href="https://conflictreadyusa.com/reports/virginia-cyber-emergency-dec31/">Virginia Cyber Emergency</a>. No new verified escalation was found in the last hour itself: the Sohar tanker blast, Al Faya crew missing, Red Sea mines and Riyadh interceptions are already carded, and explosions reported overnight in Bandar Abbas and on Qeshm Island remain unconfirmed, with CENTCOM denying US strikes.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: five states on cyber emergency footing in one month means AI-assisted attacks on US government services are now a standing homeland threat, not isolated incidents.</p>
+    <p class="hs-lede">One new verified development joins the dashboard: declassified US intelligence seen by Reuters on Friday says Cuba and Nicaragua rely heavily on China to develop uncrewed drone systems, with Russia supplying specialized components, training and technical support, and that Cuba has likely been testing unmanned surface vessels and unmanned underwater vehicles for more than a year. Cuba also confirmed Friday that a building destroyed in Monday's US strikes near Havana had housed a drone manufacturing facility, while saying its drones were strictly for defense — see <a href="https://conflictreadyusa.com/reports/cuba-china-drone-supply-jan1/">China Supplies Cuba</a>. No other new verified US-threat escalation was found this hour: the Sohar tanker blast, Al Faya crew missing, Red Sea mines and Riyadh interceptions are already carded, and explosions reported overnight in Bandar Abbas and on Qeshm Island remain unconfirmed, with CENTCOM denying US strikes.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: Chinese-supplied drone components and Cuban uncrewed surface and underwater testing put a foreign-backed uncrewed threat close to the US coast and Caribbean shipping, days after US bombs hit the factory Cuba now confirms built drones.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/centcom-mine-drone-dec28/">Mine Drone Destroyed <span class="arr" aria-hidden="true">↓</span></a>
@@ -1274,6 +1274,24 @@ var THEATER_NAMES = {
   "americas":"Americas / Caribbean"
 };
 var REPORTS = [
+{
+  id:"cuba-china-drone-supply-jan1",
+  ts:"2027-01-01T16:04:00Z",
+  group:"Friday, January 1, 2027",
+  theater:"americas",
+  severity:"medium",
+  category:"Declassified US intelligence says Cuba and Nicaragua rely heavily on China for drone systems; Cuba likely testing unmanned surface and underwater vehicles",
+  title:"Cuba, Nicaragua depending on China for drone systems, US intelligence says (Reuters, Jan 1, 2027); Cuba says drones built at bombed military site were strictly for defense (Reuters, Jan 1, 2027)",
+  headline:"China Supplies Cuba",
+  simple:"Cuba and Nicaragua are relying heavily on China to develop uncrewed drone systems, according to declassified US intelligence seen by Reuters on Friday, January 1, 2027. The assessment, in a memo being sent to lawmakers on Capitol Hill on Friday and provided to Reuters by a White House official, also said the two countries rely on other partners such as Russia for specialized components, training and technical support, and that Beijing probably views shipping UAV components to Cuba and Nicaragua as a low-risk way to support them. The memo said intelligence indicates Cuba has likely been testing unmanned surface vessels and unmanned underwater vehicles for more than a year. Separately on Friday, Cuba confirmed for the first time that a building destroyed in Monday's US strikes near Havana's port had housed a drone manufacturing facility, while saying the drones made there were strictly for defense.",
+  summary:"What happened — Declassified US intelligence seen by Reuters on Friday, January 1, 2027, says Cuba and Nicaragua are relying heavily on China to develop uncrewed drone systems, and also rely on other partners like Russia for specialized components, training and technical support. A memo outlining the assessment was being sent to lawmakers on Capitol Hill on Friday; a White House official provided the memo to Reuters. The assessment said Beijing probably views shipping UAV components to Cuba and Nicaragua as a low-risk means of supporting these partners, and that intelligence indicates Cuba has likely been testing unmanned surface vessels and unmanned underwater vehicles for more than a year. Context — the disclosure came days after US strikes on a military-industrial complex near Havana's port, which President Trump said were meant to eliminate Cuba's offensive drone and missile program. On Friday, Cuban authorities led journalists through the bombed buildings; Lazaro Hernandez, director of the Granma military-industrial complex, said two buildings were destroyed and two others partially destroyed by 16 bombs in the early hours of Monday, confirmed US-circulated drone photographs were authentic, and confirmed the destroyed building had housed the drone manufacturing operation. Contested / attributed claims — Cuba says the drones manufactured at the site were intended strictly for defensive purposes; the US president said the site was building and testing attack drones. The China/Russia supply role and the year-plus of Cuban unmanned surface and underwater testing are US intelligence assessments reported by Reuters, with the testing described as likely, not independently confirmed in the report; no range, payload, or specific system was named. Why this matters for the US: Chinese-supplied drone components plus Cuban testing of uncrewed surface and underwater vehicles puts a foreign-backed uncrewed threat close to the US coast and Caribbean shipping, days after US bombs hit the factory Cuba now confirms built drones.",
+  confidence:"High that Reuters saw the declassified US intelligence memo being sent to lawmakers on Jan 1, 2027, and that Cuba confirmed a drone manufacturing building was destroyed in Monday's US strike. The supply role of China/Russia and Cuba's likely year-plus unmanned surface/underwater testing are attributed US intelligence assessments; whether the drones were offensive (US claim) or strictly defensive (Cuba's claim) is contested.",
+  flag:"Rated Medium for the US: declassified US intelligence says China heavily supplies Cuba's and Nicaragua's drone development and Cuba has likely tested unmanned surface and underwater vehicles for over a year, with no specific system, range, or imminent attack named.",
+  sources:[
+    {name:"Reuters — Cuba, Nicaragua depending on China for drone systems, US intelligence says", date:"Jan 1, 2027", url:"https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/"},
+    {name:"Reuters — Cuba says drones built at bombed military site were strictly for defense", date:"Jan 1, 2027", url:"https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/"}
+  ]
+},
 {
   id:"sohar-tanker-blast-dec31",
   ts:"2026-12-31T22:56:00Z",
@@ -8668,6 +8686,9 @@ var UNVERIFIED = [
 var ALL_REPORTS = REPORTS.concat(UNVERIFIED);
 
 var GLOSSARY = {
+  "unmanned surface vessels": "Crewless boats or ships operated remotely or autonomously — they can patrol, watch, or carry sensors or weapons without putting sailors aboard.",
+  "unmanned underwater vehicles": "Crewless submersibles operated remotely or autonomously underwater — used for surveillance, inspection, or potentially delivering a payload beneath the surface.",
+  "UAV": "Unmanned aerial vehicle — an aircraft with no pilot aboard, flown remotely or autonomously; commonly called a drone.",
   "IDF": "The Israel Defense Forces — Israel's military.",
   "interceptor drones": "Drones built to hunt and destroy other drones or incoming aerial threats in flight \u2014 a cheaper layer of air defence than firing a missile at every incoming drone. Parts for them are part of the NATO and Ukrainian air-defence supply chain.",
   "hybrid sabotage": "Covert attacks below the level of open war \u2014 arson, sabotage, cyberattacks or vandalism, often carried out through intermediaries so the state behind them can deny involvement. The aim is to damage or intimidate without triggering a direct military response.",
