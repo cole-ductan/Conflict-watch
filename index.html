@@ -723,15 +723,15 @@
   </section>
 
   <section class="hourly-scan" id="hourlyScan" aria-label="Hourly scan summary">
-    <div class="threat" id="threatLevel" data-level="high" role="alert" aria-label="Current threat level">
+    <div class="threat" id="threatLevel" data-level="critical" role="alert" aria-label="Current threat level: Critical">
       <span class="threat-badge" aria-hidden="true">
         <svg class="ico-alert" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e4574d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" fill="rgba(228,87,77,.25)"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17.2" r="0.6" fill="#e4574d"/></svg>
         <svg class="ico-calm" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3fae7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(63,174,122,.18)"/><path d="m8.2 12.4 2.6 2.6 5-5.4"/></svg>
         <span class="threat-pulse"></span>
       </span>
       <div class="threat-copy">
-        <p class="threat-title">Threat Level: <span class="threat-name" id="threatName">High</span></p>
-        <p class="threat-sub" id="threatSub">Substantial High briefs active in the latest reporting — Two Flaws Exploited · Iraq Strike Kills Four.</p>
+        <p class="threat-title">Threat Level: <span class="threat-name" id="threatName">Critical</span></p>
+        <p class="threat-sub" id="threatSub">Substantial Critical brief active in the latest reporting — Strikes Resume On Iran.</p>
       </div>
     </div>
     <div class="hs-head">
@@ -739,16 +739,16 @@
         <span class="hs-dot" aria-hidden="true"></span>
         <h3>Hourly Scan</h3>
       </div>
-      <span class="hs-time">Updated Fri Jan 1, 2027, 8:51 PM CT</span>
-      <p class="hs-meta"><span id="hsLatest">Latest 7:50 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">51 High</span></p>
+      <span class="hs-time">Updated Fri Jan 1, 2027, 9:51 PM CT</span>
+      <p class="hs-meta"><span id="hsLatest">Latest 9:29 PM CT</span><span class="sep" aria-hidden="true">·</span><span id="hsHigh">54 High</span></p>
     </div>
-    <p class="hs-lede">Saudi Arabia said it intercepted and destroyed five ballistic missiles launched from Iran toward Al-Kharj, home to Prince Sultan Air Base and US troops — see <a href="https://conflictreadyusa.com/reports/saudi-intercepts-five-missiles-jan1/">Saudi Intercepts Five Missiles</a> — and Kuwait said its air defences were confronting Iranian missile attacks with sirens sounding across the country — see <a href="https://conflictreadyusa.com/reports/kuwait-missile-attack-jan1/">Kuwait Under Missile Attack</a>. UKMTO also reported a tanker struck by an unknown projectile inside the Strait of Hormuz on Dec 31 — see <a href="https://conflictreadyusa.com/reports/ukmto-002-27-hormuz-tanker-dec31/">Tanker Struck In Hormuz</a>. Iran separately claimed a large-scale drone operation against US bases across the region, which remains unverified with no US confirmation.</p>
-    <p class="hs-why"><span>Why this matters for the US</span>: Iranian ballistic missiles now reaching Saudi Arabia and Kuwait put US bases and personnel across the Gulf in the direct retaliation arc.</p>
+    <p class="hs-lede">Qatar said its armed forces were intercepting hostile air attacks late Friday — see <a href="https://conflictreadyusa.com/reports/qatar-intercepts-air-attacks-jan1/">Qatar Intercepts Air Attacks</a> — and Emirates temporarily suspended check-in for flights departing Dubai, with some flights delayed or cancelled after a temporary partial UAE airspace closure — see <a href="https://conflictreadyusa.com/reports/emirates-suspends-dubai-checkin-jan1/">Dubai Check-In Suspended</a>. UKMTO also warned of significant military activity in the Strait of Hormuz and possible electronic interference with ship navigation and communications — see <a href="https://conflictreadyusa.com/reports/ukmto-003-27-hormuz-advisory-jan1/">Hormuz Military Activity</a>. Iran&rsquo;s IRGC separately claimed its strikes destroyed radar and fuel facilities at Al Udeid in Qatar and infrastructure and fuel tanks at Al Minhad in the UAE, a claim that remains unverified with no US or host-government confirmation.</p>
+    <p class="hs-why"><span>Why this matters for the US</span>: air attacks over Qatar, disruption at Dubai&rsquo;s hub, and military activity in the Strait of Hormuz put US personnel, travelers, and shipping at risk across the Gulf at the same time.</p>
     <div class="hs-links">
       <span class="hs-links-label">Latest briefs</span>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/us-israel-strikes-iran-jan1/">Strikes Resume On Iran <span class="arr" aria-hidden="true">↓</span></a>
+      <a class="hs-link" href="https://conflictreadyusa.com/reports/qatar-intercepts-air-attacks-jan1/">Qatar Intercepts Air Attacks <span class="arr" aria-hidden="true">↓</span></a>
       <a class="hs-link" href="https://conflictreadyusa.com/reports/saudi-intercepts-five-missiles-jan1/">Saudi Intercepts Five Missiles <span class="arr" aria-hidden="true">↓</span></a>
-      <a class="hs-link" href="https://conflictreadyusa.com/reports/kuwait-missile-attack-jan1/">Kuwait Under Missile Attack <span class="arr" aria-hidden="true">↓</span></a>
     </div>
   </section>
 
@@ -1275,6 +1275,42 @@ var THEATER_NAMES = {
 };
 var REPORTS = [
 {
+  id:"emirates-suspends-dubai-checkin-jan1",
+  ts:"2027-01-02T03:29:00Z",
+  group:"Friday, January 1, 2027",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"Emirates temporarily suspends check-in for flights departing Dubai due to the ongoing situation; some flights at DXB and DWC delayed or cancelled after a temporary partial UAE airspace closure",
+  title:"Emirates temporarily suspends check-in for flights departing Dubai (Emirates Support, Jan 2, 2027)",
+  headline:"Dubai Check-In Suspended",
+  simple:"Emirates said late Friday, January 1, 2027 (about 9:29 PM CT) that it had temporarily suspended check-in for flights departing Dubai due to the ongoing situation, and advised customers not to proceed to the airport until further notice and to check its website for updates. Dubai Airports said some flights at DXB and DWC were delayed or cancelled after a temporary partial closure of UAE airspace. No blanket cancellation of all flights was announced and no restart time was given. The suspension followed the UAE missile threat earlier in the evening (see the UAE Missile Threat brief). Disruption at Dubai, one of the world's busiest connecting hubs, strands and diverts US travelers and cargo connections across the region.",
+  summary:"What happened — Emirates Support posted at about 10:29 PM ET Friday, January 1, 2027 (9:29 PM CT) that Emirates had temporarily suspended check-in for flights departing Dubai due to the ongoing situation, advising customers not to proceed to the airport until further notice and to check the Emirates website. Dubai Airports said some flights at DXB and DWC were delayed or cancelled after a temporary partial closure of UAE airspace. Context — The suspension came hours after the United States and Israel resumed major strikes on Iran, the UAE said its air defences had detected and intercepted a missile threat, and Qatar said it was intercepting hostile air attacks; see the Strikes Resume On Iran, UAE Missile Threat, and Qatar Intercepts Air Attacks briefs. Contested / attributed claims — The suspension and the airport delays are attributed to Emirates Support and Dubai Airports statements; no blanket cancellation of all flights was announced, no restart time was given, and the duration of the airspace closure was not confirmed. Why this matters for the US: suspending check-in at Dubai, a global connecting hub, strands and diverts US travelers and cargo connections across the region and signals Gulf airspace is no longer reliably open as the resumed war widens.",
+  confidence:"High that Emirates temporarily suspended check-in for Dubai departures and advised customers not to proceed to the airport (Emirates Support statement). Restart time and the full extent of delays and cancellations unconfirmed.",
+  flag:"Rated Medium for the US: check-in suspended at the Dubai hub strands and diverts US travelers and cargo connections across the region, but it is a disruption measure, not a direct attack on US interests.",
+  sources:[
+    {name:"The Contrail — Emirates Dubai check-in suspended", date:"Jan 2, 2027", url:"https://www.thecontrail.org/emirates-dubai-check-in-suspended-jan-2027/"},
+    {name:"Virgin Radio Dubai — Emirates temporarily suspends flight check-ins", date:"Jan 2, 2027", url:"https://www.virginradiodubai.com/trending/uae/emirates-temporarily-suspends-flight-check-ins/"}
+  ]
+},
+{
+  id:"qatar-intercepts-air-attacks-jan1",
+  ts:"2027-01-02T02:48:00Z",
+  group:"Friday, January 1, 2027",
+  theater:"iran-gulf",
+  severity:"high",
+  category:"Qatar's Ministry of Defence says the Qatar Armed Forces are intercepting hostile air attacks; origin, count, target, damage and casualties not stated",
+  title:"Qatar says its armed forces are intercepting hostile air attacks (Qatar Ministry of Defence statement on X, Jan 2, 2027)",
+  headline:"Qatar Intercepts Air Attacks",
+  simple:"Qatar's Ministry of Defence said Friday evening, January 1, 2027 (8:48 PM CT) that the Qatar Armed Forces were currently intercepting hostile air attacks, and that sounds heard in some areas were due to air-defence interceptions. The ministry told the public to follow safety guidance and official sources. It did not say where the attacks came from, how many there were, what they targeted, or whether anyone was hurt or anything damaged. Fox News reported a US official said Iran fired missiles at Gulf states including the UAE, Qatar, Bahrain, and Kuwait. Qatar hosts Al Udeid Air Base, a major US air hub and forward headquarters for CENTCOM, so air attacks over Qatar directly endanger US personnel — but Al Udeid has not been confirmed as a target or hit.",
+  summary:"What happened — Qatar's Ministry of Defence posted at 02:48 UTC Saturday, January 2, 2027 (8:48 PM CT Friday, January 1) that the Qatar Armed Forces were currently intercepting hostile air attacks, that sounds heard in some areas were due to air-defence interceptions, and that the public should follow safety guidance and official sources. Context — The statement came hours after the United States and Israel resumed major strikes on Iran and Iran fired missiles toward Israel, and after missile threats and interceptions were reported over the UAE, Jordan, Saudi Arabia, and Kuwait; see the Strikes Resume On Iran, Iran Fires Back, UAE Missile Threat, Missiles Over Jordan, Saudi Intercepts Five Missiles, and Kuwait Under Missile Attack briefs. Contested / attributed claims — Qatar's statement did not name the origin, count, or intended target of the attacks, or any damage or casualties. Fox News reported a US official said Iran fired missiles at Gulf states including the UAE, Qatar, Bahrain, and Kuwait; that attribution rests on the US official as reported, not on Qatar's statement. Qatar hosts Al Udeid Air Base, a major US air hub and forward headquarters for CENTCOM, but Al Udeid should not be presented as a confirmed target or hit; a separate IRGC claim of damage at Al Udeid is in the Unverified section. Why this matters for the US: hostile air attacks being intercepted over Qatar endanger US personnel at Al Udeid and the regional air operations run from there, and show another Gulf state hosting US forces is now under fire.",
+  confidence:"High that Qatar's Ministry of Defence said its armed forces were intercepting hostile air attacks (ministry statement on X). Origin, count, target, damage, and casualties unconfirmed in the statement; the attribution to Iran rests on a US official reported by Fox News.",
+  flag:"Rated High for the US: hostile air attacks intercepted over Qatar, which hosts Al Udeid Air Base, US personnel, and CENTCOM's forward headquarters, put US forces and regional air operations at direct risk.",
+  sources:[
+    {name:"The Right News — live coverage quoting the Qatar Ministry of Defence statement", date:"Jan 2, 2027", url:"https://therightnews.co.uk/article/live-iran-explosions-israel-alert-latest-updates/"},
+    {name:"Fox News — Iran fires at US, Israeli targets; US official says Iran fired missiles at Gulf states", date:"Jan 2, 2027", url:"https://foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you"}
+  ]
+},
+{
   id:"saudi-intercepts-five-missiles-jan1",
   ts:"2027-01-02T01:50:00Z",
   group:"Friday, January 1, 2027",
@@ -1307,6 +1343,23 @@ var REPORTS = [
   flag:"Rated High for the US: Iran-attributed missile attacks on Kuwait, which hosts Camp Arifjan and Ali Al Salem Air Base, directly endanger US personnel in the Gulf.",
   sources:[
     {name:"Kuwait Army General Staff statement via KUNA — sirens, air defences confronting Iranian missile attacks", date:"Jan 2, 2027", url:"https://www.newkerala.com/news/b/iran-strikes-back-as-missiles-target-gulf-states-994.htm"}
+  ]
+},
+{
+  id:"ukmto-003-27-hormuz-advisory-jan1",
+  ts:"2027-01-02T01:16:00Z",
+  group:"Friday, January 1, 2027",
+  theater:"iran-gulf",
+  severity:"medium",
+  category:"UKMTO Advisory 003-27: significant military activity in the Strait of Hormuz, potential elevated electronic interference including AIS, navigation and communications disruption; vessels advised to transit with caution",
+  title:"UKMTO Advisory 003-27 — significant military activity in Strait of Hormuz (UKMTO, Jan 2, 2027)",
+  headline:"Hormuz Military Activity",
+  simple:"UK Maritime Trade Operations (UKMTO) warned in Advisory 003-27, issued Friday evening, January 1, 2027 (7:16 PM CT), that it was aware of significant military activity in the Strait of Hormuz, with the incident dated January 2 and ongoing and the source verified. UKMTO warned of potential elevated electronic interference, including disruption to AIS ship-tracking signals, navigation, and communications, and advised vessels to transit with caution and report any suspicious, kinetic, or electronic interference. No formal closure of the strait was announced and the advisory named no specific vessel or attack. Military activity and navigation interference in Hormuz threaten the shipping and energy route US forces are working to keep open.",
+  summary:"What happened — UK Maritime Trade Operations (UKMTO) issued Advisory 003-27 at 01:16 UTC Saturday, January 2, 2027 (7:16 PM CT Friday, January 1), with the incident date given as January 2, ongoing, and the source verified. UKMTO said it was aware of significant military activity in the Strait of Hormuz and warned of potential elevated electronic interference, including disruption to AIS (Automatic Identification System) ship-tracking signals, navigation, and communications. Vessels were advised to transit with caution and report any suspicious, kinetic, or electronic interference to UKMTO. Context — The advisory came the same evening the United States and Israel resumed major strikes on Iran, and a day after UKMTO Warning 002-27 reported a tanker struck by an unknown projectile inside the strait on December 31; see the Strikes Resume On Iran and Tanker Struck In Hormuz briefs. Contested / unknown — No formal closure of the Strait of Hormuz was announced, and the advisory named no specific vessel, attacker, or attack; the nature of the military activity was not specified. Why this matters for the US: significant military activity plus interference with AIS, navigation, and communications in the Strait of Hormuz threatens US and allied shipping, energy flows, and naval operations in the chokepoint a fifth of the world's traded oil and gas passes through.",
+  confidence:"High that UKMTO issued Advisory 003-27 warning of significant military activity and potential electronic interference in the Strait of Hormuz (advisory text, source verified). The nature of the activity and any specific vessel or attack unconfirmed; no closure announced.",
+  flag:"Rated Medium for the US: significant military activity and possible AIS, navigation, and communications interference in the Strait of Hormuz raise shipping and energy-route risk, with no closure or specific attack confirmed in the advisory.",
+  sources:[
+    {name:"DEFCON Level — UKMTO warns of military activity in Strait of Hormuz (quoting UKMTO Advisory 003-27 verbatim)", date:"Jan 2, 2027", url:"https://www.defconlevel.com/alert/2027-01-02-ukmto-warns-of-military-activity-in-strait-of-hormuz"}
   ]
 },
 {
@@ -8124,6 +8177,36 @@ var REPORTS = [
 
 var UNVERIFIED = [
   {
+    "id": "unverified-2027-01-01-irgc-al-udeid-al-minhad-claim",
+    "ts": "2027-01-02T03:02:00Z",
+    "group": "Friday, January 1, 2027",
+    "theater": "iran-gulf",
+    "severity": "high",
+    "category": "Claim IRGC strikes destroyed radar and fuel facilities at Al Udeid, Qatar, and infrastructure and fuel tanks at Al Minhad, UAE — no US or host-government confirmation",
+    "status": "unverified",
+    "title": "IRGC claims strikes destroyed radar/fuel facilities at Al Udeid and infrastructure/fuel tanks at Al Minhad (IRGC via Fars/Sepah News, Jan 2, 2027)",
+    "headline": "Bases Damage Claim",
+    "simple": "UNVERIFIED — Iran's IRGC claimed late Friday, January 1, 2027 US time that a new wave of its Operation Fath al-Mobin destroyed Israel's Defence Ministry and seriously damaged or destroyed radar and fuel tanks at Al Udeid Air Base in Qatar and infrastructure and fuel tanks at Al Minhad Air Base in the UAE. The claim, carried by Fars and Sepah News, has no US or host-government confirmation and no independent damage evidence has been reported. Qatar separately confirmed it was intercepting hostile air attacks (see the Qatar Intercepts Air Attacks brief), which does not confirm damage at Al Udeid or Al Minhad, so this claim goes in the Unverified section, not the main feed. If true, damage to radar and fuel facilities at Al Udeid and Al Minhad would impair US regional air operations.",
+    "claimBy": "Iran's Islamic Revolutionary Guard Corps (IRGC) Aerospace Force, via Fars / Sepah News",
+    "claimText": "In a new wave of Operation Fath al-Mobin, IRGC strikes destroyed Israel's Defence Ministry and seriously damaged or destroyed radar and fuel tanks at Al Udeid Air Base in Qatar and infrastructure and fuel tanks at Al Minhad Air Base in the UAE.",
+    "summary": "What is claimed — Iran's IRGC Aerospace Force announced a new wave of Operation Fath al-Mobin and claimed its strikes destroyed Israel's Defence Ministry and caused serious damage or destruction to radar and fuel tanks at Al Udeid Air Base in Qatar and to infrastructure and fuel tanks at Al Minhad Air Base in the UAE, according to Fars and Sepah News reporting of the IRGC statement late Friday, January 1, 2027 US time. Why this is unverified — The claim rests on the IRGC via Fars/Sepah News only; there is no US or host-government confirmation and no independent damage evidence, imagery, or casualty account has been reported. Context — Qatar separately confirmed its armed forces were intercepting hostile air attacks the same evening (see the Qatar Intercepts Air Attacks brief) and the UAE had earlier reported intercepting a missile threat (see the UAE Missile Threat brief); neither confirmation establishes damage at Al Udeid or Al Minhad. Al Udeid hosts US forces and CENTCOM's forward headquarters. Why this matters for the US: if true, destruction of radar and fuel facilities at Al Udeid and Al Minhad would impair US regional air operations and endanger US personnel; unverified, it is an Iranian claim, not confirmed damage.",
+    "confidence": "Unverified — IRGC claim via Fars/Sepah News only; no US or host-government confirmation and no independent damage evidence.",
+    "whyUnverified": "IRGC/Fars claim only, with no US or host-government confirmation and no independent damage evidence; Qatar separately confirming it was intercepting hostile air attacks does not confirm base damage at Al Udeid or Al Minhad.",
+    "flag": "Rated High as a claim for the US: if confirmed, destruction of radar and fuel facilities at Al Udeid and Al Minhad would impair US air operations across the Gulf.",
+    "sources": [
+      {
+        "name": "Daily Zone Report — IRGC claims strikes on US-linked bases in UAE and Qatar",
+        "date": "Jan 2, 2027",
+        "url": "https://dailyzonereport.com/event/28493/irgc-claims-strikes-on-us-linked-bases-in-uae-and-qatar"
+      },
+      {
+        "name": "GoZenish — IRGC claims strikes on Al Udeid and Al Minhad",
+        "date": "Jan 2, 2027",
+        "url": "https://www.gozenish.com/article/f435bd5b-6ede-4bf8-bc15-ce62c6199ead?lang=en"
+      }
+    ]
+  },
+  {
     "id": "unverified-2027-01-01-iran-fajr-drone-operation-claim",
     "ts": "2027-01-02T01:51:00Z",
     "group": "Friday, January 1, 2027",
@@ -9034,6 +9117,9 @@ var UNVERIFIED = [
 var ALL_REPORTS = REPORTS.concat(UNVERIFIED);
 
 var GLOSSARY = {
+  "Al Udeid": "A major air base in Qatar that hosts US forces and serves as a forward headquarters for CENTCOM, the US military command for the Middle East — a hub for US air operations across the region.",
+  "Al Minhad": "An air base in the United Arab Emirates that hosts coalition forces supporting air operations across the region.",
+  "AIS": "Automatic Identification System — the transponder system ships use to broadcast their identity, position, course, and speed so other vessels and authorities can track them. Interference with AIS makes ships harder to identify and raises collision and misidentification risk.",
   "Al-Kharj": "A governorate (province) southeast of Riyadh, Saudi Arabia, that hosts Prince Sultan Air Base, where US troops are stationed.",
   "Prince Sultan Air Base": "A major Saudi air base in Al-Kharj governorate southeast of Riyadh that hosts US troops and aircraft.",
   "KUNA": "The Kuwait News Agency — Kuwait's state news agency, which carries official government and military statements.",
@@ -9220,6 +9306,7 @@ var GLOSSARY = {
 };
 
 var TERM_KEYS = {
+  "Al Udeid Air Base":"Al Udeid", "Al Udeid":"Al Udeid", "Al Minhad Air Base":"Al Minhad", "Al Minhad":"Al Minhad", "AIS":"AIS",
   "Prince Sultan Air Base":"Prince Sultan Air Base", "Al-Kharj":"Al-Kharj", "Camp Arifjan":"Camp Arifjan", "KUNA":"KUNA", "Fath al-Mobin":"Fath al-Mobin", "Fajr":"Fajr", "IRNA":"IRNA",
   "Popular Mobilisation Forces":"Popular Mobilisation Forces", "PMF":"PMF", "Green Zone":"Green Zone", "GBU-43":"GBU-43", "MOAB":"MOAB",
   "NCEMA":"NCEMA", "Level 4":"Level 4",
@@ -9365,7 +9452,7 @@ var TERM_KEYS = {
   "credentials":"credentials", "Credentials":"credentials",
   "exfiltration":"exfiltration", "Exfiltration":"exfiltration"
 };
-var TERM_RE = /(^|[^A-Za-z])((?:Prince Sultan Air Base|Camp Arifjan|Fath al-Mobin|Al-Kharj|KUNA|IRNA|Fajr|Popular Mobilisation Forces|Green Zone|GBU-43|PMF|MOAB|NCEMA|Level 4|IDF|interceptor drones|Interceptor drones|interceptor drone|interceptor-drone|hybrid sabotage|Hybrid sabotage|hybrid-sabotage|Hybrid-sabotage|exfiltration|Exfiltration|combat alert duty|Combat alert duty|combat-alert-duty|Combat-alert-duty|ICBMs|ICBM|UN Security Council|international law|International law|Florida Straits|Yucatan Channel|combat readiness|Combat readiness|authentication bypass|Authentication bypass|diplomatic relations|Diplomatic relations|repatriation flights|Repatriation flights|cryptocurrency exchange|EHR|Microsoft Entra ID|Microsoft 365|persistent access|service principals|service-principal|service principal|Entra ID|API keys|API key|ITSM|OAuth|LDAP|cyber extortion|Cyber extortion|plaintext passwords|Plaintext passwords|plaintext password|weak credentials|Weak credentials|weak-credentials|Weak-credentials|credentials|Credentials|GRU|TNT|export-controlled|Export-controlled|export controls|Export controls|export control|Export control|programmable logic controllers|Programmable logic controllers|programmable logic controller|Programmable logic controller|Megaspeed|Nvidia|GPUs|GPU|Military Demarcation Line \(MDL\)|Demilitarized Zone \(DMZ\)|Congressional Research Service|concurrent resolutions|Concurrent resolutions|concurrent resolution|Concurrent resolution|war-powers|War-powers|war powers|War powers|Internet Information Services|Naval Support Activity Bahrain|Military Demarcation Line|Demilitarized Zone|Joint Chiefs of Staff|Joint Chiefs|suspicious activity reports|Suspicious activity reports|suspicious activity report|Suspicious activity report|Bank Secrecy Act|maritime militias|Maritime militias|maritime militia|Maritime militia|territorial sea|Territorial sea|first island chain|First island chain|amphibious landing|Amphibious landing|Baltic Air Policing|US Cyber Command|Cloud One|control plane|Control plane|bulk carriers|Bulk carriers|bulk carrier|Bulk carrier|Gulf of Oman|Fujairah|maritime law enforcement|Maritime law enforcement|delimitation|Delimitation|median line|Median line|Office of the Director of National Intelligence|open-source intelligence|Open-source intelligence|National Crime Information Center|Government Accountability Office|Known Exploited Vulnerabilities|Outer Space Treaty|kinetic weapons|Kinetic weapons|kinetic weapon|Kinetic weapon|low-Earth-orbit|Low-Earth-orbit|low-Earth orbit|Low-Earth orbit|low Earth orbit|Low Earth orbit|anti-ship cruise missiles|Anti-ship cruise missiles|anti-ship cruise missile|Anti-ship cruise missile|tactical nuclear weapons|Tactical nuclear weapons|uranium enrichment|Uranium enrichment|uranium-enrichment|Uranium-enrichment|centrifuges|Centrifuges|centrifuge|Centrifuge|plutonium|Plutonium|Yongbyon|UK Maritime Trade Operations|liquefied natural gas|Liquefied natural gas|liquefied petroleum gas|Liquefied petroleum gas|air defence identification zone|Air defence identification zone|air defences|Air defences|air defence|Air defence|Ali Al Salem Air Base|chemical weapons|Chemical weapons|chemical weapon|Chemical weapon|dirty bombs|Dirty bomb|dirty bomb|dirty-bomb|precision munitions|Precision munitions|cruise missiles|Cruise missiles|cruise missile|Cruise missile|nautical miles|Nautical miles|nautical mile|Nautical mile|Bab el-Mandeb|Strait of Hormuz|Qeshm Island|Kuwait|Bahrain|Tsushima Strait|Yellow Sea|Red Sea|Khamis Mushait|Ras Isa|Ras Tanura|Jazan|Jizan|Saada|Arabian Gulf|Gulf of Aden|non-NATO ally|Riffa Air Base|one-way attack drones|one-way attack drone|Shaheds|Shahed|ballistic missiles|ballistic missile|carrier strike groups|carrier strike group|East-West oil pipeline|East-West Pipeline|PGSA blacklist|blacklisting|Blacklisting|blacklisted|Blacklisted|blacklists|Blacklists|blacklist|Blacklist|Conflict Zone|conflict zone|conflict-zone|Khorramshahr|RAF Fairford|Fifth Fleet|port sides|Port sides|port side|Port side|product tanker|Product tanker|Saudi-led coalition|saudi-led coalition|Houthis|Houthi|(?<!Kataib )Hezbollah|Hodeidah|leak sites|Leak sites|leak site|Leak site|ransomware|Ransomware|malware|Malware|SharePoint|NetScaler|bootkit|Bootkit|single-sign-on|zero-days|Zero-days|zero-day|Zero-day|vCenter|CVSS|SAML|Unemployment insurance|unemployment insurance|National Guard|CISA|ARTEX|BEACON|SSO|KEV|VPN|ASP\.NET|IIS|NCIC|CENTCOM|UKMTO|FCDO|IRGC|PLCs|PLC|EASA|CZIB|IAEA|NATO|ADNOC|ODNI|OSINT|FinCEN|Patriot|Typhon|Tu-95s|Tu-95|LNG|LPG|ADIZ|STEP|JMIC|FIRs|FIR|PGSA|AWACS|Kh-101|ship-to-ship transfers|Ship-to-ship transfers|ship-to-ship transfer|Ship-to-ship transfer|naval blockade|Naval blockade|Blockade|blockade|projectiles|projectile|Projectile|tugs|Tugs|tug|Tug|waterline|Waterline))(?![A-Za-z0-9])/g;
+var TERM_RE = /(^|[^A-Za-z])((?:Al Udeid Air Base|Al Udeid|Al Minhad Air Base|Al Minhad|AIS|Prince Sultan Air Base|Camp Arifjan|Fath al-Mobin|Al-Kharj|KUNA|IRNA|Fajr|Popular Mobilisation Forces|Green Zone|GBU-43|PMF|MOAB|NCEMA|Level 4|IDF|interceptor drones|Interceptor drones|interceptor drone|interceptor-drone|hybrid sabotage|Hybrid sabotage|hybrid-sabotage|Hybrid-sabotage|exfiltration|Exfiltration|combat alert duty|Combat alert duty|combat-alert-duty|Combat-alert-duty|ICBMs|ICBM|UN Security Council|international law|International law|Florida Straits|Yucatan Channel|combat readiness|Combat readiness|authentication bypass|Authentication bypass|diplomatic relations|Diplomatic relations|repatriation flights|Repatriation flights|cryptocurrency exchange|EHR|Microsoft Entra ID|Microsoft 365|persistent access|service principals|service-principal|service principal|Entra ID|API keys|API key|ITSM|OAuth|LDAP|cyber extortion|Cyber extortion|plaintext passwords|Plaintext passwords|plaintext password|weak credentials|Weak credentials|weak-credentials|Weak-credentials|credentials|Credentials|GRU|TNT|export-controlled|Export-controlled|export controls|Export controls|export control|Export control|programmable logic controllers|Programmable logic controllers|programmable logic controller|Programmable logic controller|Megaspeed|Nvidia|GPUs|GPU|Military Demarcation Line \(MDL\)|Demilitarized Zone \(DMZ\)|Congressional Research Service|concurrent resolutions|Concurrent resolutions|concurrent resolution|Concurrent resolution|war-powers|War-powers|war powers|War powers|Internet Information Services|Naval Support Activity Bahrain|Military Demarcation Line|Demilitarized Zone|Joint Chiefs of Staff|Joint Chiefs|suspicious activity reports|Suspicious activity reports|suspicious activity report|Suspicious activity report|Bank Secrecy Act|maritime militias|Maritime militias|maritime militia|Maritime militia|territorial sea|Territorial sea|first island chain|First island chain|amphibious landing|Amphibious landing|Baltic Air Policing|US Cyber Command|Cloud One|control plane|Control plane|bulk carriers|Bulk carriers|bulk carrier|Bulk carrier|Gulf of Oman|Fujairah|maritime law enforcement|Maritime law enforcement|delimitation|Delimitation|median line|Median line|Office of the Director of National Intelligence|open-source intelligence|Open-source intelligence|National Crime Information Center|Government Accountability Office|Known Exploited Vulnerabilities|Outer Space Treaty|kinetic weapons|Kinetic weapons|kinetic weapon|Kinetic weapon|low-Earth-orbit|Low-Earth-orbit|low-Earth orbit|Low-Earth orbit|low Earth orbit|Low Earth orbit|anti-ship cruise missiles|Anti-ship cruise missiles|anti-ship cruise missile|Anti-ship cruise missile|tactical nuclear weapons|Tactical nuclear weapons|uranium enrichment|Uranium enrichment|uranium-enrichment|Uranium-enrichment|centrifuges|Centrifuges|centrifuge|Centrifuge|plutonium|Plutonium|Yongbyon|UK Maritime Trade Operations|liquefied natural gas|Liquefied natural gas|liquefied petroleum gas|Liquefied petroleum gas|air defence identification zone|Air defence identification zone|air defences|Air defences|air defence|Air defence|Ali Al Salem Air Base|chemical weapons|Chemical weapons|chemical weapon|Chemical weapon|dirty bombs|Dirty bomb|dirty bomb|dirty-bomb|precision munitions|Precision munitions|cruise missiles|Cruise missiles|cruise missile|Cruise missile|nautical miles|Nautical miles|nautical mile|Nautical mile|Bab el-Mandeb|Strait of Hormuz|Qeshm Island|Kuwait|Bahrain|Tsushima Strait|Yellow Sea|Red Sea|Khamis Mushait|Ras Isa|Ras Tanura|Jazan|Jizan|Saada|Arabian Gulf|Gulf of Aden|non-NATO ally|Riffa Air Base|one-way attack drones|one-way attack drone|Shaheds|Shahed|ballistic missiles|ballistic missile|carrier strike groups|carrier strike group|East-West oil pipeline|East-West Pipeline|PGSA blacklist|blacklisting|Blacklisting|blacklisted|Blacklisted|blacklists|Blacklists|blacklist|Blacklist|Conflict Zone|conflict zone|conflict-zone|Khorramshahr|RAF Fairford|Fifth Fleet|port sides|Port sides|port side|Port side|product tanker|Product tanker|Saudi-led coalition|saudi-led coalition|Houthis|Houthi|(?<!Kataib )Hezbollah|Hodeidah|leak sites|Leak sites|leak site|Leak site|ransomware|Ransomware|malware|Malware|SharePoint|NetScaler|bootkit|Bootkit|single-sign-on|zero-days|Zero-days|zero-day|Zero-day|vCenter|CVSS|SAML|Unemployment insurance|unemployment insurance|National Guard|CISA|ARTEX|BEACON|SSO|KEV|VPN|ASP\.NET|IIS|NCIC|CENTCOM|UKMTO|FCDO|IRGC|PLCs|PLC|EASA|CZIB|IAEA|NATO|ADNOC|ODNI|OSINT|FinCEN|Patriot|Typhon|Tu-95s|Tu-95|LNG|LPG|ADIZ|STEP|JMIC|FIRs|FIR|PGSA|AWACS|Kh-101|ship-to-ship transfers|Ship-to-ship transfers|ship-to-ship transfer|Ship-to-ship transfer|naval blockade|Naval blockade|Blockade|blockade|projectiles|projectile|Projectile|tugs|Tugs|tug|Tug|waterline|Waterline))(?![A-Za-z0-9])/g;
 function linkify(text){
   return esc(text).replace(TERM_RE, function(m, pre, label){
     return pre + "<button type='button' class='term' data-term='" + TERM_KEYS[label] + "'>" + label + "</button>";
